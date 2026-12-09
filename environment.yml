@@ -1,0 +1,37 @@
+# Pinned to the environment that produced the submitted results (Python 3.11.14, macOS arm64, Nov 2026).
+#   conda env create -f environment.yml
+#   conda activate hk-mtr-network-analysis
+#   python -m playwright install chromium        # headless browser for KaTeX, the paper/slide PDFs and slide checks
+name: hk-mtr-network-analysis
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11.14
+  - pip=26.0.1
+  # notebook execution
+  - ipykernel=7.2.0
+  - jupyter_client=8.8.0
+  - jupyter_core=5.9.1
+  - nbclient=0.10.4
+  - nbconvert-core=7.17.0
+  - nbformat=5.10.4
+  - jupyterlab=4.5.4                # optional: interactive use only
+  # PDF tooling (pdffonts/pdftotext, structure check, overlay) and the slide-6 animation
+  - poppler=26.02.0
+  - qpdf=12.3.2
+  - pikepdf=10.12.0
+  - ffmpeg=8.0.1
+  - pip:
+      - numpy==2.4.6
+      - pandas==3.0.5
+      - scipy==1.17.1
+      - scikit-learn==1.9.1
+      - networkx==3.6.1
+      - matplotlib==3.11.1
+      - plotly==7.0.0
+      - playwright==1.63.0
+      - pypdf==7.2.0
+      # website build (WebP conversion and WOFF2 font subsetting in scripts/build_site.py)
+      - pillow==12.1.1
+      - fonttools==4.64.0
+      - brotli==1.2.0

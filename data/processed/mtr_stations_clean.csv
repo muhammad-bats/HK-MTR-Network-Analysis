@@ -1,0 +1,98 @@
+station,chinese_name,station_code,lat,lon,lines,n_lines,is_interchange,region,min_to_central,km_to_central,min_to_cbd,oct_fare_to_central
+Admiralty,金鐘,ADM,22.2788,114.1646,EAL;ISL;SIL;TWL,4,True,Hong Kong Island,1.85,0.902,0.0,4.9
+Airport,機場,AIR,22.316,113.9366,AEL,1,False,Lantau & Airport,32.91,32.879,32.91,
+AsiaWorld-Expo,博覽館,AWE,22.3218,113.9412,AEL,1,False,Lantau & Airport,34.27,33.791,34.27,
+Austin,柯士甸,AUS,22.303625,114.166767,TML,1,False,Kowloon,15.43,5.09,12.34,10.6
+Causeway Bay,銅鑼灣,CAB,22.2802,114.1835,ISL,1,False,Hong Kong Island,6.12,3.191,4.27,5.9
+Central,中環,CEN,22.282171,114.157825,ISL;TWL,2,True,Hong Kong Island,0.0,0.0,0.0,0.0
+Chai Wan,柴灣,CHW,22.2644,114.2368,ISL,1,False,Hong Kong Island,24.05,12.401,22.2,9.2
+Che Kung Temple,車公廟,CKT,22.3748,114.1861,TML,1,False,NT East & North,25.53,15.093,19.68,17.2
+Cheung Sha Wan,長沙灣,CSW,22.3354,114.1563,TWL,1,False,Kowloon,16.75,8.872,14.9,13.2
+Choi Hung,彩虹,CHH,22.3348,114.2089,KTL,1,False,Kowloon,27.64,13.652,21.79,15.8
+City One,第一城,CIO,22.3828,114.2035,TML,1,False,NT East & North,28.86,17.407,23.01,17.2
+Diamond Hill,鑽石山,DIH,22.3401,114.2016,KTL;TML,2,True,Kowloon,22.69,10.496,16.84,15.8
+Disneyland Resort,迪士尼,DIS,22.3155,114.0451,DRL,1,False,Lantau & Airport,36.31,25.262,36.31,27.9
+East Tsim Sha Tsui,尖東,ETS,22.2953,114.1742,TML,1,True,Kowloon,13.6,3.721,10.51,10.6
+Exhibition Centre,會展,EXC,22.2818,114.1754,EAL,1,False,Hong Kong Island,7.65,2.225,1.8,4.9
+Fanling,粉嶺,FAN,22.4921,114.1387,EAL,1,False,NT East & North,40.0,33.817,34.15,22.2
+Fo Tan,火炭,FOT,22.3953,114.1982,EAL,1,False,NT East & North,24.43,17.822,18.58,17.6
+Fortress Hill,炮台山,FOH,22.2881,114.1936,ISL,1,False,Hong Kong Island,9.73,4.923,7.88,5.9
+HKU,香港大學,HKU,22.2841,114.136,ISL,1,False,Hong Kong Island,5.6,2.75,5.6,5.9
+Hang Hau,坑口,HAH,22.3156,114.2644,TKL,1,False,NT East & North,29.78,14.518,27.93,15.8
+Heng Fa Chuen,杏花邨,HFC,22.2769,114.2398,ISL,1,False,Hong Kong Island,21.35,10.778,19.5,9.2
+Heng On,恆安,HEO,22.4174,114.2258,TML,1,False,NT East & North,35.18,22.565,29.33,20.8
+Hin Keng,顯徑,HIK,22.364,114.171,TML,1,False,NT East & North,25.96,15.645,20.11,17.1
+Ho Man Tin,何文田,HOM,22.3093,114.183,KTL;TML,2,True,Kowloon,15.99,5.824,10.14,13.2
+Hong Kong,香港,HOK,22.2848,114.158,AEL;TCL,2,True,Hong Kong Island,8.5,0.29,8.5,0.0
+Hung Hom,紅磡,HUH,22.3029,114.1816,EAL;TML,2,True,Kowloon,10.58,4.997,4.73,12.6
+Jordan,佐敦,JOR,22.3049,114.1718,TWL,1,False,Kowloon,7.52,4.376,5.67,10.6
+Kai Tak,啟德,KAT,22.3305,114.199,TML,1,False,Kowloon,20.95,9.242,15.1,13.2
+Kam Sheung Road,錦上路,KSR,22.434789,114.0635,TML,1,False,NT West & NW,34.48,23.269,31.58,28.0
+Kennedy Town,堅尼地城,KET,22.2812,114.129,ISL,1,False,Hong Kong Island,7.45,3.649,7.45,5.9
+Kowloon,九龍,KOW,22.3049,114.1615,AEL;TCL,2,True,Kowloon,11.02,2.871,11.02,10.6
+Kowloon Bay,九龍灣,KOB,22.3235,114.2141,KTL,1,False,Kowloon,30.27,15.209,24.42,15.8
+Kowloon Tong,九龍塘,KOT,22.336786,114.177542,EAL;KTL,2,True,Kowloon,15.69,9.583,9.84,13.2
+Kwai Fong,葵芳,KWF,22.3569,114.1279,TWL,1,False,NT West & NW,24.32,11.203,24.14,15.8
+Kwai Hing,葵興,KWH,22.3632,114.1312,TWL,1,False,NT West & NW,26.15,12.091,25.97,15.8
+Kwun Tong,觀塘,KWT,22.3121,114.2265,KTL,1,False,Kowloon,30.78,12.648,28.53,15.8
+LOHAS Park,康城,LHP,22.2957,114.2689,TKL,1,False,NT East & North,30.55,15.171,28.7,15.8
+Lai Chi Kok,茘枝角,LCK,22.3373,114.1482,TWL,1,False,Kowloon,18.69,9.851,16.84,15.8
+Lai King,茘景,LAK,22.3484,114.1261,TCL;TWL,2,True,NT West & NW,18.24,10.105,18.24,15.8
+Lam Tin,藍田,LAT,22.3064,114.2331,KTL,1,False,Kowloon,28.74,11.589,26.89,15.8
+Lei Tung,利東,LET,22.2421,114.1562,SIL,1,False,Hong Kong Island,15.62,7.168,9.77,7.4
+Lo Wu,羅湖,LOW,22.5283,114.1134,EAL,1,False,NT East & North,45.86,39.357,40.01,52.2
+Lok Fu,樂富,LOF,22.338,114.1871,KTL,1,False,Kowloon,21.81,10.714,15.96,15.8
+Lok Ma Chau,落馬洲,LMC,22.5144,114.0657,EAL,1,False,NT East & North,48.71,43.005,42.86,52.2
+Long Ping,朗屏,LOP,22.447594,114.0256,TML,1,False,NT West & NW,39.73,28.027,36.83,29.3
+Ma On Shan,馬鞍山,MOS,22.4247,114.2316,TML,1,False,NT East & North,36.84,23.713,30.99,20.8
+Mei Foo,美孚,MEF,22.338,114.139028,TML;TWL,2,True,Kowloon,20.75,10.93,18.18,15.8
+Mong Kok,旺角,MOK,22.31925,114.169361,KTL;TWL,2,True,Kowloon,11.27,6.218,9.42,13.2
+Mong Kok East,旺角東,MKK,22.3222,114.1728,EAL,1,False,Kowloon,13.42,7.652,7.57,12.9
+Nam Cheong,南昌,NAC,22.326497,114.153089,TCL;TML,2,True,Kowloon,14.6,5.895,14.6,13.2
+Ngau Tau Kok,牛頭角,NTK,22.315457,114.21901,KTL,1,False,Kowloon,32.44,16.38,26.59,15.8
+North Point,北角,NOP,22.2909,114.2007,ISL;TKL,2,True,Hong Kong Island,11.58,5.828,9.73,7.4
+Ocean Park,海洋公園,OCP,22.2486,114.174,SIL,1,False,Hong Kong Island,11.35,4.886,5.5,5.9
+Olympic,奧運,OLY,22.3178,114.1602,TCL,1,False,Kowloon,12.9,4.513,12.9,13.2
+Po Lam,寶琳,POA,22.3224,114.258,TKL,1,False,NT East & North,31.91,15.661,30.06,15.8
+Prince Edward,太子,PRE,22.3245,114.1683,KTL;TWL,2,True,Kowloon,12.85,6.895,11.0,13.2
+Quarry Bay,鰂魚涌,QUB,22.2878,114.2096,ISL;TKL,2,True,Hong Kong Island,13.68,6.944,11.83,7.4
+Sai Wan Ho,西灣河,SWH,22.2816,114.2224,ISL,1,False,Hong Kong Island,17.25,8.639,15.4,9.2
+Sai Ying Pun,西營盤,SYP,22.2856,114.143,ISL,1,False,Hong Kong Island,3.82,1.907,3.82,4.9
+Sha Tin,沙田,SHT,22.3825,114.1875,EAL,1,False,NT East & North,22.06,15.771,16.21,17.1
+Sha Tin Wai,沙田圍,STW,22.3771,114.195,TML,1,False,NT East & North,27.14,16.176,21.29,17.2
+Sham Shui Po,深水埗,SSP,22.3307,114.1623,TWL,1,False,Kowloon,14.88,7.95,13.03,13.2
+Shau Kei Wan,筲箕灣,SKW,22.2789,114.2289,ISL,1,False,Hong Kong Island,19.02,9.474,17.17,9.2
+Shek Kip Mei,石硤尾,SKM,22.332025,114.168889,KTL,1,False,Kowloon,18.76,7.851,16.02,13.2
+Shek Mun,石門,SHM,22.3877,114.2083,TML,1,False,NT East & North,30.28,18.245,24.43,17.2
+Sheung Shui,上水,SHS,22.5012,114.128,EAL,1,False,NT East & North,42.09,35.52,36.24,22.2
+Sheung Wan,上環,SHW,22.2862,114.1518,ISL,1,False,Hong Kong Island,1.81,0.872,1.81,4.9
+Siu Hong,兆康,SIH,22.412414,113.978611,TML,1,False,NT West & NW,47.44,35.931,44.54,29.3
+South Horizons,海怡半島,SOH,22.2425,114.1491,SIL,1,False,Hong Kong Island,17.39,8.002,11.54,7.4
+Sung Wong Toi,宋皇臺,SUW,22.3258,114.191,TML,1,False,Kowloon,19.32,8.13,13.47,13.2
+Sunny Bay,欣澳,SUN,22.3318,114.0288,DRL;TCL,2,True,Lantau & Airport,28.19,22.447,28.19,22.2
+Tai Koo,太古,TAK,22.2846,114.2161,ISL,1,False,Hong Kong Island,15.48,7.807,13.63,7.4
+Tai Po Market,大埔墟,TAP,22.4446,114.1706,EAL,1,False,NT East & North,32.84,26.61,26.99,19.9
+Tai Shui Hang,大水坑,TSH,22.4088,114.223,TML,1,False,NT East & North,33.53,21.426,27.68,20.8
+Tai Wai,大圍,TAW,22.3731,114.1786,EAL;TML,2,True,NT East & North,20.06,14.188,14.21,17.1
+Tai Wo,太和,TWO,22.4511,114.1611,EAL,1,False,NT East & North,34.68,27.995,28.83,19.9
+Tai Wo Hau,大窩口,TWH,22.3708,114.125,TWL,1,False,NT West & NW,28.36,13.297,28.18,15.8
+Tin Hau,天后,TIH,22.2827,114.1917,ISL,1,False,Hong Kong Island,8.1,4.203,6.25,5.9
+Tin Shui Wai,天水圍,TIS,22.4481,114.0048,TML,1,False,NT West & NW,42.4,30.465,39.5,29.3
+Tiu Keng Leng,調景嶺,TIK,22.3041,114.2524,KTL;TKL,2,True,NT East & North,25.67,12.373,23.82,15.8
+To Kwa Wan,土瓜灣,TKW,22.3172,114.188,TML,1,False,Kowloon,17.66,6.985,11.81,13.2
+Tseung Kwan O,將軍澳,TKO,22.3074,114.26,TKL,1,False,NT East & North,27.62,13.358,25.77,15.8
+Tsim Sha Tsui,尖沙咀,TST,22.2973,114.1722,TWL,1,True,Kowloon,5.6,3.411,3.75,10.6
+Tsing Yi,青衣,TSY,22.3584,114.107,AEL;TCL,2,True,NT West & NW,20.75,12.678,20.75,15.8
+Tsuen Wan,荃灣,TSW,22.3736,114.1178,TWL,1,False,NT West & NW,30.23,14.213,30.05,15.8
+Tsuen Wan West,荃灣西,TWW,22.3682,114.1098,TML,1,False,NT West & NW,25.86,13.234,22.96,17.8
+Tuen Mun,屯門,TUM,22.3941,113.973194,TML,1,False,NT West & NW,50.08,38.338,47.18,29.3
+Tung Chung,東涌,TUC,22.2893,113.9416,TCL,1,False,Lantau & Airport,36.86,34.006,36.86,24.3
+University,大學,UNI,22.4134,114.2102,EAL,1,False,NT East & North,27.3,20.513,21.45,18.4
+Wan Chai,灣仔,WAC,22.2773,114.1728,ISL,1,False,Hong Kong Island,3.79,1.883,1.94,4.9
+Whampoa,黃埔,WHA,22.305,114.19,KTL,1,False,Kowloon,18.02,7.881,16.09,13.2
+Wong Chuk Hang,黃竹坑,WCH,22.248,114.168,SIL,1,False,Hong Kong Island,12.97,5.594,7.12,7.4
+Wong Tai Sin,黃大仙,WTS,22.3417,114.1939,KTL,1,False,Kowloon,23.69,11.639,17.84,15.8
+Wu Kai Sha,烏溪沙,WKS,22.4291,114.2438,TML,1,False,NT East & North,38.8,25.247,32.95,20.8
+Yau Ma Tei,油麻地,YMT,22.3128,114.170694,KTL;TWL,2,True,Kowloon,9.5,5.385,7.65,13.2
+Yau Tong,油塘,YAT,22.2979,114.2371,KTL;TKL,2,True,Kowloon,22.57,10.414,20.72,15.8
+Yuen Long,元朗,YUL,22.4462,114.0355,TML,1,False,NT West & NW,38.05,26.854,35.15,29.3

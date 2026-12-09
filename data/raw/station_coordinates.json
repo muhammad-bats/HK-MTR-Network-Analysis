@@ -1,0 +1,492 @@
+{
+  "Admiralty": {
+    "lat": 22.2788,
+    "lon": 114.1646,
+    "source": "Wikidata"
+  },
+  "Airport": {
+    "lat": 22.316,
+    "lon": 113.9366,
+    "source": "Wikidata"
+  },
+  "AsiaWorld-Expo": {
+    "lat": 22.3218,
+    "lon": 113.9412,
+    "source": "Wikidata"
+  },
+  "Austin": {
+    "lat": 22.303625,
+    "lon": 114.166767,
+    "source": "Wikidata"
+  },
+  "Causeway Bay": {
+    "lat": 22.2802,
+    "lon": 114.1835,
+    "source": "Wikidata"
+  },
+  "Central": {
+    "lat": 22.282171,
+    "lon": 114.157825,
+    "source": "Wikidata"
+  },
+  "Chai Wan": {
+    "lat": 22.2644,
+    "lon": 114.2368,
+    "source": "Wikidata"
+  },
+  "Che Kung Temple": {
+    "lat": 22.3748,
+    "lon": 114.1861,
+    "source": "Wikidata"
+  },
+  "Cheung Sha Wan": {
+    "lat": 22.3354,
+    "lon": 114.1563,
+    "source": "Wikidata"
+  },
+  "Choi Hung": {
+    "lat": 22.3348,
+    "lon": 114.2089,
+    "source": "Wikidata"
+  },
+  "City One": {
+    "lat": 22.3828,
+    "lon": 114.2035,
+    "source": "Wikidata"
+  },
+  "Diamond Hill": {
+    "lat": 22.3401,
+    "lon": 114.2016,
+    "source": "Wikidata"
+  },
+  "Disneyland Resort": {
+    "lat": 22.3155,
+    "lon": 114.0451,
+    "source": "Wikidata"
+  },
+  "East Tsim Sha Tsui": {
+    "lat": 22.2953,
+    "lon": 114.1742,
+    "source": "Wikidata"
+  },
+  "Exhibition Centre": {
+    "lat": 22.2818,
+    "lon": 114.1754,
+    "source": "Wikidata"
+  },
+  "Fanling": {
+    "lat": 22.4921,
+    "lon": 114.1387,
+    "source": "Wikidata"
+  },
+  "Fo Tan": {
+    "lat": 22.3953,
+    "lon": 114.1982,
+    "source": "Wikidata"
+  },
+  "Fortress Hill": {
+    "lat": 22.2881,
+    "lon": 114.1936,
+    "source": "Wikidata"
+  },
+  "HKU": {
+    "lat": 22.2841,
+    "lon": 114.136,
+    "source": "Wikidata"
+  },
+  "Hang Hau": {
+    "lat": 22.3156,
+    "lon": 114.2644,
+    "source": "Wikidata"
+  },
+  "Heng Fa Chuen": {
+    "lat": 22.2769,
+    "lon": 114.2398,
+    "source": "Wikidata"
+  },
+  "Heng On": {
+    "lat": 22.4174,
+    "lon": 114.2258,
+    "source": "Wikidata"
+  },
+  "Hin Keng": {
+    "lat": 22.364,
+    "lon": 114.171,
+    "source": "Wikidata"
+  },
+  "Ho Man Tin": {
+    "lat": 22.3093,
+    "lon": 114.183,
+    "source": "Wikidata"
+  },
+  "Hong Kong": {
+    "lat": 22.2848,
+    "lon": 114.158,
+    "source": "Wikidata"
+  },
+  "Hung Hom": {
+    "lat": 22.3029,
+    "lon": 114.1816,
+    "source": "Wikidata"
+  },
+  "Jordan": {
+    "lat": 22.3049,
+    "lon": 114.1718,
+    "source": "Wikidata"
+  },
+  "Kai Tak": {
+    "lat": 22.3305,
+    "lon": 114.199,
+    "source": "Wikidata"
+  },
+  "Kam Sheung Road": {
+    "lat": 22.434789,
+    "lon": 114.0635,
+    "source": "Wikidata"
+  },
+  "Kennedy Town": {
+    "lat": 22.2812,
+    "lon": 114.129,
+    "source": "Wikidata"
+  },
+  "Kowloon": {
+    "lat": 22.3049,
+    "lon": 114.1615,
+    "source": "Wikidata"
+  },
+  "Kowloon Bay": {
+    "lat": 22.3235,
+    "lon": 114.2141,
+    "source": "Wikidata"
+  },
+  "Kowloon Tong": {
+    "lat": 22.336786,
+    "lon": 114.177542,
+    "source": "Wikidata"
+  },
+  "Kwai Fong": {
+    "lat": 22.3569,
+    "lon": 114.1279,
+    "source": "Wikidata"
+  },
+  "Kwai Hing": {
+    "lat": 22.3632,
+    "lon": 114.1312,
+    "source": "Wikidata"
+  },
+  "Kwun Tong": {
+    "lat": 22.3121,
+    "lon": 114.2265,
+    "source": "Wikidata"
+  },
+  "LOHAS Park": {
+    "lat": 22.2957,
+    "lon": 114.2689,
+    "source": "Wikidata"
+  },
+  "Lai Chi Kok": {
+    "lat": 22.3373,
+    "lon": 114.1482,
+    "source": "Wikidata"
+  },
+  "Lai King": {
+    "lat": 22.3484,
+    "lon": 114.1261,
+    "source": "Wikidata"
+  },
+  "Lam Tin": {
+    "lat": 22.3064,
+    "lon": 114.2331,
+    "source": "Wikidata"
+  },
+  "Lei Tung": {
+    "lat": 22.2421,
+    "lon": 114.1562,
+    "source": "Wikidata"
+  },
+  "Lo Wu": {
+    "lat": 22.5283,
+    "lon": 114.1134,
+    "source": "Wikidata"
+  },
+  "Lok Fu": {
+    "lat": 22.338,
+    "lon": 114.1871,
+    "source": "Wikidata"
+  },
+  "Lok Ma Chau": {
+    "lat": 22.5144,
+    "lon": 114.0657,
+    "source": "Wikidata"
+  },
+  "Long Ping": {
+    "lat": 22.447594,
+    "lon": 114.0256,
+    "source": "Wikidata"
+  },
+  "Ma On Shan": {
+    "lat": 22.4247,
+    "lon": 114.2316,
+    "source": "Wikidata"
+  },
+  "Mei Foo": {
+    "lat": 22.338,
+    "lon": 114.139028,
+    "source": "Wikidata"
+  },
+  "Mong Kok": {
+    "lat": 22.31925,
+    "lon": 114.169361,
+    "source": "Wikidata"
+  },
+  "Mong Kok East": {
+    "lat": 22.3222,
+    "lon": 114.1728,
+    "source": "Wikidata"
+  },
+  "Nam Cheong": {
+    "lat": 22.326497,
+    "lon": 114.153089,
+    "source": "Wikidata"
+  },
+  "Ngau Tau Kok": {
+    "lat": 22.315457,
+    "lon": 114.21901,
+    "source": "Wikidata"
+  },
+  "North Point": {
+    "lat": 22.2909,
+    "lon": 114.2007,
+    "source": "Wikidata"
+  },
+  "Ocean Park": {
+    "lat": 22.2486,
+    "lon": 114.174,
+    "source": "Wikidata"
+  },
+  "Olympic": {
+    "lat": 22.3178,
+    "lon": 114.1602,
+    "source": "Wikidata"
+  },
+  "Po Lam": {
+    "lat": 22.3224,
+    "lon": 114.258,
+    "source": "Wikidata"
+  },
+  "Prince Edward": {
+    "lat": 22.3245,
+    "lon": 114.1683,
+    "source": "Wikidata"
+  },
+  "Quarry Bay": {
+    "lat": 22.2878,
+    "lon": 114.2096,
+    "source": "Wikidata"
+  },
+  "Sai Wan Ho": {
+    "lat": 22.2816,
+    "lon": 114.2224,
+    "source": "Wikidata"
+  },
+  "Sai Ying Pun": {
+    "lat": 22.2856,
+    "lon": 114.143,
+    "source": "Wikidata"
+  },
+  "Sha Tin": {
+    "lat": 22.3825,
+    "lon": 114.1875,
+    "source": "Wikidata"
+  },
+  "Sha Tin Wai": {
+    "lat": 22.3771,
+    "lon": 114.195,
+    "source": "Wikidata"
+  },
+  "Sham Shui Po": {
+    "lat": 22.3307,
+    "lon": 114.1623,
+    "source": "Wikidata"
+  },
+  "Shau Kei Wan": {
+    "lat": 22.2789,
+    "lon": 114.2289,
+    "source": "Wikidata"
+  },
+  "Shek Kip Mei": {
+    "lat": 22.332025,
+    "lon": 114.168889,
+    "source": "Wikidata"
+  },
+  "Shek Mun": {
+    "lat": 22.3877,
+    "lon": 114.2083,
+    "source": "Wikidata"
+  },
+  "Sheung Shui": {
+    "lat": 22.5012,
+    "lon": 114.128,
+    "source": "Wikidata"
+  },
+  "Sheung Wan": {
+    "lat": 22.2862,
+    "lon": 114.1518,
+    "source": "Wikidata"
+  },
+  "Siu Hong": {
+    "lat": 22.412414,
+    "lon": 113.978611,
+    "source": "Wikidata"
+  },
+  "South Horizons": {
+    "lat": 22.2425,
+    "lon": 114.1491,
+    "source": "Wikidata"
+  },
+  "Sung Wong Toi": {
+    "lat": 22.3258,
+    "lon": 114.191,
+    "source": "Wikidata"
+  },
+  "Sunny Bay": {
+    "lat": 22.3318,
+    "lon": 114.0288,
+    "source": "Wikidata"
+  },
+  "Tai Koo": {
+    "lat": 22.2846,
+    "lon": 114.2161,
+    "source": "Wikidata"
+  },
+  "Tai Po Market": {
+    "lat": 22.4446,
+    "lon": 114.1706,
+    "source": "Wikidata"
+  },
+  "Tai Shui Hang": {
+    "lat": 22.4088,
+    "lon": 114.223,
+    "source": "Wikidata"
+  },
+  "Tai Wai": {
+    "lat": 22.3731,
+    "lon": 114.1786,
+    "source": "Wikidata"
+  },
+  "Tai Wo": {
+    "lat": 22.4511,
+    "lon": 114.1611,
+    "source": "Wikidata"
+  },
+  "Tai Wo Hau": {
+    "lat": 22.3708,
+    "lon": 114.125,
+    "source": "Wikidata"
+  },
+  "Tin Hau": {
+    "lat": 22.2827,
+    "lon": 114.1917,
+    "source": "Wikidata"
+  },
+  "Tin Shui Wai": {
+    "lat": 22.4481,
+    "lon": 114.0048,
+    "source": "Wikidata"
+  },
+  "Tiu Keng Leng": {
+    "lat": 22.3041,
+    "lon": 114.2524,
+    "source": "Wikidata"
+  },
+  "To Kwa Wan": {
+    "lat": 22.3172,
+    "lon": 114.188,
+    "source": "Wikidata"
+  },
+  "Tseung Kwan O": {
+    "lat": 22.3074,
+    "lon": 114.26,
+    "source": "Wikidata"
+  },
+  "Tsim Sha Tsui": {
+    "lat": 22.2973,
+    "lon": 114.1722,
+    "source": "Wikidata"
+  },
+  "Tsing Yi": {
+    "lat": 22.3584,
+    "lon": 114.107,
+    "source": "Wikidata"
+  },
+  "Tsuen Wan": {
+    "lat": 22.3736,
+    "lon": 114.1178,
+    "source": "Wikidata"
+  },
+  "Tsuen Wan West": {
+    "lat": 22.3682,
+    "lon": 114.1098,
+    "source": "Wikidata"
+  },
+  "Tuen Mun": {
+    "lat": 22.3941,
+    "lon": 113.973194,
+    "source": "Wikidata"
+  },
+  "Tung Chung": {
+    "lat": 22.2893,
+    "lon": 113.9416,
+    "source": "Wikidata"
+  },
+  "University": {
+    "lat": 22.4134,
+    "lon": 114.2102,
+    "source": "Wikidata"
+  },
+  "Wan Chai": {
+    "lat": 22.2773,
+    "lon": 114.1728,
+    "source": "Wikidata"
+  },
+  "Whampoa": {
+    "lat": 22.305,
+    "lon": 114.19,
+    "source": "Wikidata"
+  },
+  "Wong Chuk Hang": {
+    "lat": 22.248,
+    "lon": 114.168,
+    "source": "Wikidata"
+  },
+  "Wong Tai Sin": {
+    "lat": 22.3417,
+    "lon": 114.1939,
+    "source": "Wikidata"
+  },
+  "Wu Kai Sha": {
+    "lat": 22.4291,
+    "lon": 114.2438,
+    "source": "Wikidata"
+  },
+  "Yau Ma Tei": {
+    "lat": 22.3128,
+    "lon": 114.170694,
+    "source": "Wikidata"
+  },
+  "Yau Tong": {
+    "lat": 22.2979,
+    "lon": 114.2371,
+    "source": "Wikidata"
+  },
+  "Yuen Long": {
+    "lat": 22.4462,
+    "lon": 114.0355,
+    "source": "Wikidata"
+  },
+  "Racecourse": {
+    "lat": 22.4004,
+    "lon": 114.2029,
+    "source": "Wikidata"
+  }
+}

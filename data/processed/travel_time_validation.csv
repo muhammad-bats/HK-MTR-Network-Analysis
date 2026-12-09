@@ -1,0 +1,21 @@
+origin,destination,route_type,official_min,estimated_min,error_min,abs_error_min,n_transfers,transfer_penalty_min
+Kennedy Town,Chai Wan,ISL end-to-end,37.0,31.5,-5.5,5.5,0,4.0
+Central,Chai Wan,ISL urban,24.0,24.05,0.05,0.05,0,4.0
+Central,Tsuen Wan,TWL end-to-end,30.0,30.23,0.23,0.23,2,4.0
+Admiralty,Tsim Sha Tsui,TWL cross-harbour,4.0,3.75,-0.25,0.25,0,4.0
+Central,Mong Kok,TWL urban,11.0,11.27,0.27,0.27,0,4.0
+Whampoa,Tiu Keng Leng,KTL end-to-end,36.0,32.77,-3.23,3.23,2,4.0
+Tuen Mun,Wu Kai Sha,TML end-to-end,75.0,67.64,-7.36,7.36,0,4.0
+Tuen Mun,Hung Hom,TML west corridor,40.0,38.45,-1.55,1.55,0,4.0
+Admiralty,Lo Wu,EAL cross-harbour to border,44.0,40.01,-3.99,3.99,0,4.0
+Sha Tin,Admiralty,EAL direct,17.0,16.21,-0.79,0.79,0,4.0
+Hung Hom,Kowloon Tong,EAL urban,6.5,5.11,-1.39,1.39,0,4.0
+Hong Kong,Tung Chung,TCL end-to-end,28.0,28.36,0.36,0.36,0,4.0
+Hong Kong,Airport,AEL express,24.0,23.91,-0.09,0.09,0,4.0
+Kowloon,Airport,AEL express,22.0,21.44,-0.56,0.56,0,4.0
+Admiralty,South Horizons,SIL end-to-end,12.0,11.54,-0.46,0.46,0,4.0
+North Point,Po Lam,TKL end-to-end,17.0,16.33,-0.67,0.67,0,4.0
+Sunny Bay,Disneyland Resort,DRL shuttle,4.0,4.12,0.12,0.12,0,4.0
+Central,Tung Chung,Walkway + TCL,32.0,36.86,4.86,4.86,1,4.0
+Admiralty,Wu Kai Sha,EAL + TML transfer,33.0,32.95,-0.05,0.05,1,4.0
+Tseung Kwan O,Central,TKL + ISL transfer,23.0,27.62,4.62,4.62,1,4.0

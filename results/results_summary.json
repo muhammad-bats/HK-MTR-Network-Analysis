@@ -1,0 +1,2657 @@
+{
+  "validation": {
+    "n_benchmarks": 20,
+    "tau_rule": "leave-one-out CV over tau grid; tau minimises in-sample MAE on all 20 routes (ties -> smaller tau)",
+    "tau_grid": [
+      0.0,
+      0.5,
+      1.0,
+      1.5,
+      2.0,
+      2.5,
+      3.0,
+      3.5,
+      4.0,
+      4.5,
+      5.0,
+      5.5,
+      6.0
+    ],
+    "tau_chosen": 4.0,
+    "mae_in_sample": 1.82,
+    "mae_loocv": 1.82,
+    "rmse_loocv": 2.85,
+    "rmse": 2.85,
+    "r2": 0.9689,
+    "mae_by_tau": {
+      "0": 2.77,
+      "0.5": 2.6,
+      "1": 2.42,
+      "1.5": 2.27,
+      "2": 2.15,
+      "2.5": 2.02,
+      "3": 1.95,
+      "3.5": 1.87,
+      "4": 1.82,
+      "4.5": 1.89,
+      "5": 1.99,
+      "5.5": 2.06,
+      "6": 2.14
+    },
+    "loocv_tau_counts": {
+      "4": 20
+    },
+    "mae_min": 1.82,
+    "rmse_min": 2.85,
+    "tau_sensitivity_headlines": {
+      "3.5": {
+        "tau": 3.5,
+        "tai_wai_loss_pct": 20.6,
+        "nol_max_saving_min": 45.5,
+        "nol_max_saving_od": "Kam Sheung Road -> Lok Ma Chau",
+        "worst_loss_after_nol_pct": 16.19,
+        "worst_station_after_nol": "Tai Wai",
+        "mean_cbd_min_by_region": {
+          "Hong Kong Island": 8.4,
+          "Kowloon": 14.2,
+          "NT West & NW": 30.6,
+          "NT East & North": 26.6,
+          "Lantau & Airport": 33.3
+        }
+      },
+      "4": {
+        "tau": 4.0,
+        "tai_wai_loss_pct": 20.54,
+        "nol_max_saving_min": 45.5,
+        "nol_max_saving_od": "Kam Sheung Road -> Lok Ma Chau",
+        "worst_loss_after_nol_pct": 16.16,
+        "worst_station_after_nol": "Tai Wai",
+        "mean_cbd_min_by_region": {
+          "Hong Kong Island": 8.4,
+          "Kowloon": 14.6,
+          "NT West & NW": 31.2,
+          "NT East & North": 26.9,
+          "Lantau & Airport": 33.7
+        }
+      },
+      "4.5": {
+        "tau": 4.5,
+        "tai_wai_loss_pct": 20.49,
+        "nol_max_saving_min": 45.5,
+        "nol_max_saving_od": "Kam Sheung Road -> Lok Ma Chau",
+        "worst_loss_after_nol_pct": 16.14,
+        "worst_station_after_nol": "Tai Wai",
+        "mean_cbd_min_by_region": {
+          "Hong Kong Island": 8.4,
+          "Kowloon": 14.9,
+          "NT West & NW": 31.5,
+          "NT East & North": 27.2,
+          "Lantau & Airport": 34.1
+        }
+      },
+      "5": {
+        "tau": 5.0,
+        "tai_wai_loss_pct": 20.44,
+        "nol_max_saving_min": 45.5,
+        "nol_max_saving_od": "Kam Sheung Road -> Lok Ma Chau",
+        "worst_loss_after_nol_pct": 16.12,
+        "worst_station_after_nol": "Tai Wai",
+        "mean_cbd_min_by_region": {
+          "Hong Kong Island": 8.4,
+          "Kowloon": 15.2,
+          "NT West & NW": 31.9,
+          "NT East & North": 27.5,
+          "Lantau & Airport": 34.5
+        }
+      }
+    }
+  },
+  "commute": {
+    "n_stations": 97,
+    "n_edges": 106,
+    "n_non_cbd": 95,
+    "mean_cbd_min": 19.77,
+    "median_cbd_min": 18.24,
+    "sd_cbd_min": 10.92,
+    "skew_cbd": 0.365,
+    "bw_cbd": 4.66,
+    "top5_longest_cbd": [
+      {
+        "station": "Tuen Mun",
+        "min": 47.2
+      },
+      {
+        "station": "Siu Hong",
+        "min": 44.5
+      },
+      {
+        "station": "Lok Ma Chau",
+        "min": 42.9
+      },
+      {
+        "station": "Lo Wu",
+        "min": 40.0
+      },
+      {
+        "station": "Tin Shui Wai",
+        "min": 39.5
+      }
+    ],
+    "all_pairs_mean_min": 30.23,
+    "all_pairs_skew": 0.364,
+    "longest_cbd_by_station": {
+      "Tuen Mun": 47.2,
+      "Siu Hong": 44.5,
+      "Lok Ma Chau": 42.9,
+      "Lo Wu": 40.0,
+      "Tin Shui Wai": 39.5
+    }
+  },
+  "criticality": {
+    "pr_iters_d85": 147,
+    "spearman_d85_wdeg": 0.7355,
+    "spearman_d99_wdeg": 0.9596,
+    "l1_d99_stationary": 0.05859,
+    "top10_fragile": [
+      {
+        "station": "Tai Wai",
+        "degree": 4,
+        "w_degree_share": 0.0206188713616061,
+        "pagerank_85": 0.01684833907701204,
+        "betweenness": 0.3217105263157895,
+        "eff_drop_pct": 20.54095667879518,
+        "gcc_pct": 81.44329896907216,
+        "n_components": 3,
+        "lines": "EAL, TML",
+        "region": "NT East & North",
+        "rank_wdeg": 4,
+        "rank_pr": 4,
+        "rank_bc": 2,
+        "rank_eff": 1
+      },
+      {
+        "station": "Admiralty",
+        "degree": 5,
+        "w_degree_share": 0.021946555024974515,
+        "pagerank_85": 0.017781662216019605,
+        "betweenness": 0.3006578947368421,
+        "eff_drop_pct": 14.621960338732057,
+        "gcc_pct": 94.84536082474226,
+        "n_components": 2,
+        "lines": "EAL, ISL, SIL, TWL",
+        "region": "Hong Kong Island",
+        "rank_wdeg": 2,
+        "rank_pr": 1,
+        "rank_bc": 3,
+        "rank_eff": 2
+      },
+      {
+        "station": "Lai King",
+        "degree": 4,
+        "w_degree_share": 0.015672398772869797,
+        "pagerank_85": 0.01537449464438268,
+        "betweenness": 0.15570175438596492,
+        "eff_drop_pct": 11.71364898709142,
+        "gcc_pct": 94.84536082474226,
+        "n_components": 2,
+        "lines": "TCL, TWL",
+        "region": "NT West & NW",
+        "rank_wdeg": 9,
+        "rank_pr": 8,
+        "rank_bc": 14,
+        "rank_eff": 3
+      },
+      {
+        "station": "Che Kung Temple",
+        "degree": 2,
+        "w_degree_share": 0.013864266741592947,
+        "pagerank_85": 0.011200927841772831,
+        "betweenness": 0.13662280701754387,
+        "eff_drop_pct": 10.897228206302781,
+        "gcc_pct": 91.75257731958763,
+        "n_components": 2,
+        "lines": "TML",
+        "region": "NT East & North",
+        "rank_wdeg": 15,
+        "rank_pr": 34,
+        "rank_bc": 23,
+        "rank_eff": 4
+      },
+      {
+        "station": "Mei Foo",
+        "degree": 4,
+        "w_degree_share": 0.01506740115955763,
+        "pagerank_85": 0.014426034068768587,
+        "betweenness": 0.218640350877193,
+        "eff_drop_pct": 10.326621654213753,
+        "gcc_pct": 91.75257731958763,
+        "n_components": 2,
+        "lines": "TML, TWL",
+        "region": "Kowloon",
+        "rank_wdeg": 11,
+        "rank_pr": 10,
+        "rank_bc": 5,
+        "rank_eff": 5
+      },
+      {
+        "station": "Sha Tin",
+        "degree": 2,
+        "w_degree_share": 0.009821833534921078,
+        "pagerank_85": 0.00967536425175959,
+        "betweenness": 0.1543859649122807,
+        "eff_drop_pct": 10.055533668932535,
+        "gcc_pct": 90.72164948453609,
+        "n_components": 2,
+        "lines": "EAL",
+        "region": "NT East & North",
+        "rank_wdeg": 58,
+        "rank_pr": 61,
+        "rank_bc": 15,
+        "rank_eff": 6
+      },
+      {
+        "station": "Sha Tin Wai",
+        "degree": 2,
+        "w_degree_share": 0.012810887583455503,
+        "pagerank_85": 0.01052499350341427,
+        "betweenness": 0.11842105263157895,
+        "eff_drop_pct": 9.560111777987586,
+        "gcc_pct": 92.78350515463917,
+        "n_components": 2,
+        "lines": "TML",
+        "region": "NT East & North",
+        "rank_wdeg": 20,
+        "rank_pr": 47,
+        "rank_bc": 33,
+        "rank_eff": 7
+      },
+      {
+        "station": "Central",
+        "degree": 3,
+        "w_degree_share": 0.014307843589670546,
+        "pagerank_85": 0.01239468808196538,
+        "betweenness": 0.13399122807017544,
+        "eff_drop_pct": 9.416976364335463,
+        "gcc_pct": 94.84536082474226,
+        "n_components": 2,
+        "lines": "ISL, TWL",
+        "region": "Hong Kong Island",
+        "rank_wdeg": 13,
+        "rank_pr": 15,
+        "rank_bc": 27,
+        "rank_eff": 8
+      },
+      {
+        "station": "Quarry Bay",
+        "degree": 3,
+        "w_degree_share": 0.01317024907057882,
+        "pagerank_85": 0.01207397155506585,
+        "betweenness": 0.14605263157894738,
+        "eff_drop_pct": 9.357945929627508,
+        "gcc_pct": 93.81443298969072,
+        "n_components": 2,
+        "lines": "ISL, TKL",
+        "region": "Hong Kong Island",
+        "rank_wdeg": 17,
+        "rank_pr": 18,
+        "rank_bc": 19,
+        "rank_eff": 9
+      },
+      {
+        "station": "Fo Tan",
+        "degree": 2,
+        "w_degree_share": 0.008207114517954788,
+        "pagerank_85": 0.009513917992270667,
+        "betweenness": 0.13662280701754387,
+        "eff_drop_pct": 8.548844668669886,
+        "gcc_pct": 91.75257731958763,
+        "n_components": 2,
+        "lines": "EAL",
+        "region": "NT East & North",
+        "rank_wdeg": 71,
+        "rank_pr": 63,
+        "rank_bc": 23,
+        "rank_eff": 10
+      }
+    ],
+    "ranks_by_station": {
+      "Tai Wai": {
+        "rank_wdeg": 4,
+        "rank_pr": 4,
+        "rank_bc": 2,
+        "rank_eff": 1,
+        "eff_drop_pct": 20.54,
+        "n_components": 3
+      },
+      "Admiralty": {
+        "rank_wdeg": 2,
+        "rank_pr": 1,
+        "rank_bc": 3,
+        "rank_eff": 2,
+        "eff_drop_pct": 14.62,
+        "n_components": 2
+      },
+      "Lai King": {
+        "rank_wdeg": 9,
+        "rank_pr": 8,
+        "rank_bc": 14,
+        "rank_eff": 3,
+        "eff_drop_pct": 11.71,
+        "n_components": 2
+      },
+      "Che Kung Temple": {
+        "rank_wdeg": 15,
+        "rank_pr": 34,
+        "rank_bc": 23,
+        "rank_eff": 4,
+        "eff_drop_pct": 10.9,
+        "n_components": 2
+      },
+      "Mei Foo": {
+        "rank_wdeg": 11,
+        "rank_pr": 10,
+        "rank_bc": 5,
+        "rank_eff": 5,
+        "eff_drop_pct": 10.33,
+        "n_components": 2
+      },
+      "Sha Tin": {
+        "rank_wdeg": 58,
+        "rank_pr": 61,
+        "rank_bc": 15,
+        "rank_eff": 6,
+        "eff_drop_pct": 10.06,
+        "n_components": 2
+      },
+      "Sha Tin Wai": {
+        "rank_wdeg": 20,
+        "rank_pr": 47,
+        "rank_bc": 33,
+        "rank_eff": 7,
+        "eff_drop_pct": 9.56,
+        "n_components": 2
+      },
+      "Central": {
+        "rank_wdeg": 13,
+        "rank_pr": 15,
+        "rank_bc": 27,
+        "rank_eff": 8,
+        "eff_drop_pct": 9.42,
+        "n_components": 2
+      },
+      "Quarry Bay": {
+        "rank_wdeg": 17,
+        "rank_pr": 18,
+        "rank_bc": 19,
+        "rank_eff": 9,
+        "eff_drop_pct": 9.36,
+        "n_components": 2
+      },
+      "Fo Tan": {
+        "rank_wdeg": 71,
+        "rank_pr": 63,
+        "rank_bc": 23,
+        "rank_eff": 10,
+        "eff_drop_pct": 8.55,
+        "n_components": 2
+      },
+      "City One": {
+        "rank_wdeg": 16,
+        "rank_pr": 27,
+        "rank_bc": 41,
+        "rank_eff": 11,
+        "eff_drop_pct": 8.25,
+        "n_components": 2
+      },
+      "Yau Tong": {
+        "rank_wdeg": 48,
+        "rank_pr": 43,
+        "rank_bc": 18,
+        "rank_eff": 12,
+        "eff_drop_pct": 8.21,
+        "n_components": 2
+      },
+      "Hung Hom": {
+        "rank_wdeg": 3,
+        "rank_pr": 6,
+        "rank_bc": 1,
+        "rank_eff": 13,
+        "eff_drop_pct": 8.17,
+        "n_components": 1
+      },
+      "Diamond Hill": {
+        "rank_wdeg": 5,
+        "rank_pr": 7,
+        "rank_bc": 6,
+        "rank_eff": 14,
+        "eff_drop_pct": 7.81,
+        "n_components": 1
+      },
+      "Ho Man Tin": {
+        "rank_wdeg": 1,
+        "rank_pr": 2,
+        "rank_bc": 21,
+        "rank_eff": 15,
+        "eff_drop_pct": 7.38,
+        "n_components": 2
+      },
+      "University": {
+        "rank_wdeg": 84,
+        "rank_pr": 79,
+        "rank_bc": 33,
+        "rank_eff": 16,
+        "eff_drop_pct": 7.1,
+        "n_components": 2
+      },
+      "Tai Koo": {
+        "rank_wdeg": 26,
+        "rank_pr": 33,
+        "rank_bc": 46,
+        "rank_eff": 17,
+        "eff_drop_pct": 7.02,
+        "n_components": 2
+      },
+      "Wan Chai": {
+        "rank_wdeg": 54,
+        "rank_pr": 72,
+        "rank_bc": 10,
+        "rank_eff": 18,
+        "eff_drop_pct": 6.92,
+        "n_components": 1
+      },
+      "Sheung Wan": {
+        "rank_wdeg": 35,
+        "rank_pr": 49,
+        "rank_bc": 54,
+        "rank_eff": 19,
+        "eff_drop_pct": 6.91,
+        "n_components": 2
+      },
+      "Shek Mun": {
+        "rank_wdeg": 41,
+        "rank_pr": 62,
+        "rank_bc": 46,
+        "rank_eff": 20,
+        "eff_drop_pct": 6.81,
+        "n_components": 2
+      },
+      "Tsuen Wan West": {
+        "rank_wdeg": 93,
+        "rank_pr": 94,
+        "rank_bc": 33,
+        "rank_eff": 21,
+        "eff_drop_pct": 6.76,
+        "n_components": 2
+      },
+      "Tiu Keng Leng": {
+        "rank_wdeg": 66,
+        "rank_pr": 60,
+        "rank_bc": 46,
+        "rank_eff": 22,
+        "eff_drop_pct": 6.36,
+        "n_components": 2
+      },
+      "Tsing Yi": {
+        "rank_wdeg": 73,
+        "rank_pr": 55,
+        "rank_bc": 39,
+        "rank_eff": 23,
+        "eff_drop_pct": 6.34,
+        "n_components": 3
+      },
+      "Causeway Bay": {
+        "rank_wdeg": 56,
+        "rank_pr": 69,
+        "rank_bc": 15,
+        "rank_eff": 24,
+        "eff_drop_pct": 6.3,
+        "n_components": 1
+      },
+      "Kowloon Tong": {
+        "rank_wdeg": 7,
+        "rank_pr": 13,
+        "rank_bc": 4,
+        "rank_eff": 25,
+        "eff_drop_pct": 6.29,
+        "n_components": 1
+      },
+      "Kwai Fong": {
+        "rank_wdeg": 38,
+        "rank_pr": 38,
+        "rank_bc": 54,
+        "rank_eff": 26,
+        "eff_drop_pct": 6.05,
+        "n_components": 2
+      },
+      "Tai Po Market": {
+        "rank_wdeg": 76,
+        "rank_pr": 39,
+        "rank_bc": 41,
+        "rank_eff": 27,
+        "eff_drop_pct": 5.96,
+        "n_components": 2
+      },
+      "Tin Hau": {
+        "rank_wdeg": 28,
+        "rank_pr": 42,
+        "rank_bc": 20,
+        "rank_eff": 28,
+        "eff_drop_pct": 5.94,
+        "n_components": 1
+      },
+      "Nam Cheong": {
+        "rank_wdeg": 8,
+        "rank_pr": 9,
+        "rank_bc": 7,
+        "rank_eff": 29,
+        "eff_drop_pct": 5.78,
+        "n_components": 1
+      },
+      "Sai Wan Ho": {
+        "rank_wdeg": 25,
+        "rank_pr": 23,
+        "rank_bc": 54,
+        "rank_eff": 30,
+        "eff_drop_pct": 5.71,
+        "n_components": 2
+      },
+      "Ocean Park": {
+        "rank_wdeg": 69,
+        "rank_pr": 74,
+        "rank_bc": 54,
+        "rank_eff": 31,
+        "eff_drop_pct": 5.63,
+        "n_components": 2
+      },
+      "Fortress Hill": {
+        "rank_wdeg": 24,
+        "rank_pr": 37,
+        "rank_bc": 29,
+        "rank_eff": 32,
+        "eff_drop_pct": 5.6,
+        "n_components": 1
+      },
+      "Prince Edward": {
+        "rank_wdeg": 6,
+        "rank_pr": 12,
+        "rank_bc": 13,
+        "rank_eff": 33,
+        "eff_drop_pct": 5.56,
+        "n_components": 1
+      },
+      "Kam Sheung Road": {
+        "rank_wdeg": 89,
+        "rank_pr": 88,
+        "rank_bc": 41,
+        "rank_eff": 34,
+        "eff_drop_pct": 5.55,
+        "n_components": 2
+      },
+      "Tai Shui Hang": {
+        "rank_wdeg": 59,
+        "rank_pr": 67,
+        "rank_bc": 54,
+        "rank_eff": 35,
+        "eff_drop_pct": 5.45,
+        "n_components": 2
+      },
+      "Choi Hung": {
+        "rank_wdeg": 63,
+        "rank_pr": 76,
+        "rank_bc": 12,
+        "rank_eff": 36,
+        "eff_drop_pct": 5.39,
+        "n_components": 1
+      },
+      "North Point": {
+        "rank_wdeg": 40,
+        "rank_pr": 58,
+        "rank_bc": 37,
+        "rank_eff": 37,
+        "eff_drop_pct": 5.38,
+        "n_components": 1
+      },
+      "Tseung Kwan O": {
+        "rank_wdeg": 14,
+        "rank_pr": 5,
+        "rank_bc": 53,
+        "rank_eff": 38,
+        "eff_drop_pct": 5.38,
+        "n_components": 3
+      },
+      "Sai Ying Pun": {
+        "rank_wdeg": 33,
+        "rank_pr": 40,
+        "rank_bc": 64,
+        "rank_eff": 39,
+        "eff_drop_pct": 5.24,
+        "n_components": 2
+      },
+      "East Tsim Sha Tsui": {
+        "rank_wdeg": 12,
+        "rank_pr": 26,
+        "rank_bc": 9,
+        "rank_eff": 40,
+        "eff_drop_pct": 5.1,
+        "n_components": 1
+      },
+      "Tai Wo": {
+        "rank_wdeg": 75,
+        "rank_pr": 31,
+        "rank_bc": 46,
+        "rank_eff": 41,
+        "eff_drop_pct": 4.96,
+        "n_components": 2
+      },
+      "Yuen Long": {
+        "rank_wdeg": 62,
+        "rank_pr": 14,
+        "rank_bc": 46,
+        "rank_eff": 42,
+        "eff_drop_pct": 4.87,
+        "n_components": 2
+      },
+      "Kowloon Bay": {
+        "rank_wdeg": 65,
+        "rank_pr": 73,
+        "rank_bc": 17,
+        "rank_eff": 43,
+        "eff_drop_pct": 4.76,
+        "n_components": 1
+      },
+      "Kwai Hing": {
+        "rank_wdeg": 45,
+        "rank_pr": 35,
+        "rank_bc": 64,
+        "rank_eff": 44,
+        "eff_drop_pct": 4.62,
+        "n_components": 2
+      },
+      "To Kwa Wan": {
+        "rank_wdeg": 21,
+        "rank_pr": 59,
+        "rank_bc": 38,
+        "rank_eff": 45,
+        "eff_drop_pct": 4.59,
+        "n_components": 1
+      },
+      "Yau Ma Tei": {
+        "rank_wdeg": 10,
+        "rank_pr": 22,
+        "rank_bc": 61,
+        "rank_eff": 46,
+        "eff_drop_pct": 4.51,
+        "n_components": 1
+      },
+      "Mong Kok": {
+        "rank_wdeg": 22,
+        "rank_pr": 56,
+        "rank_bc": 70,
+        "rank_eff": 47,
+        "eff_drop_pct": 4.45,
+        "n_components": 1
+      },
+      "Ngau Tau Kok": {
+        "rank_wdeg": 51,
+        "rank_pr": 48,
+        "rank_bc": 22,
+        "rank_eff": 48,
+        "eff_drop_pct": 4.38,
+        "n_components": 1
+      },
+      "Wong Chuk Hang": {
+        "rank_wdeg": 46,
+        "rank_pr": 32,
+        "rank_bc": 64,
+        "rank_eff": 49,
+        "eff_drop_pct": 4.38,
+        "n_components": 2
+      },
+      "Austin": {
+        "rank_wdeg": 64,
+        "rank_pr": 78,
+        "rank_bc": 11,
+        "rank_eff": 50,
+        "eff_drop_pct": 4.38,
+        "n_components": 1
+      },
+      "Heng On": {
+        "rank_wdeg": 19,
+        "rank_pr": 16,
+        "rank_bc": 64,
+        "rank_eff": 51,
+        "eff_drop_pct": 4.35,
+        "n_components": 2
+      },
+      "Shau Kei Wan": {
+        "rank_wdeg": 47,
+        "rank_pr": 28,
+        "rank_bc": 64,
+        "rank_eff": 52,
+        "eff_drop_pct": 4.31,
+        "n_components": 2
+      },
+      "Exhibition Centre": {
+        "rank_wdeg": 60,
+        "rank_pr": 77,
+        "rank_bc": 8,
+        "rank_eff": 53,
+        "eff_drop_pct": 4.3,
+        "n_components": 1
+      },
+      "Sung Wong Toi": {
+        "rank_wdeg": 18,
+        "rank_pr": 51,
+        "rank_bc": 40,
+        "rank_eff": 54,
+        "eff_drop_pct": 4.26,
+        "n_components": 1
+      },
+      "Kai Tak": {
+        "rank_wdeg": 23,
+        "rank_pr": 52,
+        "rank_bc": 44,
+        "rank_eff": 55,
+        "eff_drop_pct": 4.06,
+        "n_components": 1
+      },
+      "Kwun Tong": {
+        "rank_wdeg": 42,
+        "rank_pr": 45,
+        "rank_bc": 31,
+        "rank_eff": 56,
+        "eff_drop_pct": 4.06,
+        "n_components": 1
+      },
+      "Long Ping": {
+        "rank_wdeg": 52,
+        "rank_pr": 11,
+        "rank_bc": 54,
+        "rank_eff": 57,
+        "eff_drop_pct": 4.03,
+        "n_components": 2
+      },
+      "Fanling": {
+        "rank_wdeg": 77,
+        "rank_pr": 24,
+        "rank_bc": 54,
+        "rank_eff": 58,
+        "eff_drop_pct": 3.95,
+        "n_components": 2
+      },
+      "Sham Shui Po": {
+        "rank_wdeg": 37,
+        "rank_pr": 65,
+        "rank_bc": 26,
+        "rank_eff": 59,
+        "eff_drop_pct": 3.93,
+        "n_components": 1
+      },
+      "Mong Kok East": {
+        "rank_wdeg": 70,
+        "rank_pr": 83,
+        "rank_bc": 28,
+        "rank_eff": 60,
+        "eff_drop_pct": 3.91,
+        "n_components": 1
+      },
+      "Shek Kip Mei": {
+        "rank_wdeg": 50,
+        "rank_pr": 75,
+        "rank_bc": 23,
+        "rank_eff": 61,
+        "eff_drop_pct": 3.87,
+        "n_components": 1
+      },
+      "Lam Tin": {
+        "rank_wdeg": 53,
+        "rank_pr": 50,
+        "rank_bc": 33,
+        "rank_eff": 62,
+        "eff_drop_pct": 3.75,
+        "n_components": 1
+      },
+      "Cheung Sha Wan": {
+        "rank_wdeg": 34,
+        "rank_pr": 53,
+        "rank_bc": 30,
+        "rank_eff": 63,
+        "eff_drop_pct": 3.69,
+        "n_components": 1
+      },
+      "HKU": {
+        "rank_wdeg": 30,
+        "rank_pr": 20,
+        "rank_bc": 76,
+        "rank_eff": 64,
+        "eff_drop_pct": 3.59,
+        "n_components": 2
+      },
+      "Lai Chi Kok": {
+        "rank_wdeg": 44,
+        "rank_pr": 54,
+        "rank_bc": 32,
+        "rank_eff": 65,
+        "eff_drop_pct": 3.58,
+        "n_components": 1
+      },
+      "Wong Tai Sin": {
+        "rank_wdeg": 32,
+        "rank_pr": 64,
+        "rank_bc": 75,
+        "rank_eff": 66,
+        "eff_drop_pct": 3.52,
+        "n_components": 1
+      },
+      "Lok Fu": {
+        "rank_wdeg": 43,
+        "rank_pr": 70,
+        "rank_bc": 73,
+        "rank_eff": 67,
+        "eff_drop_pct": 3.52,
+        "n_components": 1
+      },
+      "Tsim Sha Tsui": {
+        "rank_wdeg": 36,
+        "rank_pr": 68,
+        "rank_bc": 72,
+        "rank_eff": 68,
+        "eff_drop_pct": 3.5,
+        "n_components": 1
+      },
+      "Jordan": {
+        "rank_wdeg": 39,
+        "rank_pr": 71,
+        "rank_bc": 74,
+        "rank_eff": 69,
+        "eff_drop_pct": 3.44,
+        "n_components": 1
+      },
+      "Hin Keng": {
+        "rank_wdeg": 72,
+        "rank_pr": 84,
+        "rank_bc": 45,
+        "rank_eff": 70,
+        "eff_drop_pct": 3.39,
+        "n_components": 1
+      },
+      "Olympic": {
+        "rank_wdeg": 27,
+        "rank_pr": 36,
+        "rank_bc": 71,
+        "rank_eff": 71,
+        "eff_drop_pct": 3.35,
+        "n_components": 1
+      },
+      "Sunny Bay": {
+        "rank_wdeg": 87,
+        "rank_pr": 21,
+        "rank_bc": 62,
+        "rank_eff": 72,
+        "eff_drop_pct": 3.17,
+        "n_components": 3
+      },
+      "Tai Wo Hau": {
+        "rank_wdeg": 49,
+        "rank_pr": 25,
+        "rank_bc": 76,
+        "rank_eff": 73,
+        "eff_drop_pct": 3.15,
+        "n_components": 2
+      },
+      "Sheung Shui": {
+        "rank_wdeg": 61,
+        "rank_pr": 3,
+        "rank_bc": 62,
+        "rank_eff": 74,
+        "eff_drop_pct": 3.1,
+        "n_components": 3
+      },
+      "Kowloon": {
+        "rank_wdeg": 31,
+        "rank_pr": 30,
+        "rank_bc": 52,
+        "rank_eff": 75,
+        "eff_drop_pct": 3.07,
+        "n_components": 1
+      },
+      "Ma On Shan": {
+        "rank_wdeg": 29,
+        "rank_pr": 17,
+        "rank_bc": 76,
+        "rank_eff": 76,
+        "eff_drop_pct": 3.02,
+        "n_components": 2
+      },
+      "Lei Tung": {
+        "rank_wdeg": 55,
+        "rank_pr": 29,
+        "rank_bc": 76,
+        "rank_eff": 77,
+        "eff_drop_pct": 2.99,
+        "n_components": 2
+      },
+      "Tin Shui Wai": {
+        "rank_wdeg": 80,
+        "rank_pr": 66,
+        "rank_bc": 64,
+        "rank_eff": 78,
+        "eff_drop_pct": 2.94,
+        "n_components": 2
+      },
+      "Hang Hau": {
+        "rank_wdeg": 57,
+        "rank_pr": 19,
+        "rank_bc": 76,
+        "rank_eff": 79,
+        "eff_drop_pct": 2.87,
+        "n_components": 2
+      },
+      "Heng Fa Chuen": {
+        "rank_wdeg": 68,
+        "rank_pr": 46,
+        "rank_bc": 76,
+        "rank_eff": 80,
+        "eff_drop_pct": 2.84,
+        "n_components": 2
+      },
+      "Hong Kong": {
+        "rank_wdeg": 78,
+        "rank_pr": 82,
+        "rank_bc": 51,
+        "rank_eff": 81,
+        "eff_drop_pct": 2.7,
+        "n_components": 1
+      },
+      "Whampoa": {
+        "rank_wdeg": 85,
+        "rank_pr": 95,
+        "rank_bc": 84,
+        "rank_eff": 82,
+        "eff_drop_pct": 2.07,
+        "n_components": 1
+      },
+      "Airport": {
+        "rank_wdeg": 67,
+        "rank_pr": 41,
+        "rank_bc": 76,
+        "rank_eff": 83,
+        "eff_drop_pct": 2.05,
+        "n_components": 2
+      },
+      "Siu Hong": {
+        "rank_wdeg": 79,
+        "rank_pr": 44,
+        "rank_bc": 76,
+        "rank_eff": 84,
+        "eff_drop_pct": 1.96,
+        "n_components": 2
+      },
+      "Kennedy Town": {
+        "rank_wdeg": 82,
+        "rank_pr": 89,
+        "rank_bc": 84,
+        "rank_eff": 85,
+        "eff_drop_pct": 1.76,
+        "n_components": 1
+      },
+      "Tsuen Wan": {
+        "rank_wdeg": 83,
+        "rank_pr": 85,
+        "rank_bc": 84,
+        "rank_eff": 86,
+        "eff_drop_pct": 1.57,
+        "n_components": 1
+      },
+      "South Horizons": {
+        "rank_wdeg": 81,
+        "rank_pr": 81,
+        "rank_bc": 84,
+        "rank_eff": 87,
+        "eff_drop_pct": 1.52,
+        "n_components": 1
+      },
+      "Wu Kai Sha": {
+        "rank_wdeg": 86,
+        "rank_pr": 90,
+        "rank_bc": 84,
+        "rank_eff": 88,
+        "eff_drop_pct": 1.48,
+        "n_components": 1
+      },
+      "LOHAS Park": {
+        "rank_wdeg": 92,
+        "rank_pr": 93,
+        "rank_bc": 84,
+        "rank_eff": 89,
+        "eff_drop_pct": 1.42,
+        "n_components": 1
+      },
+      "Po Lam": {
+        "rank_wdeg": 88,
+        "rank_pr": 86,
+        "rank_bc": 84,
+        "rank_eff": 90,
+        "eff_drop_pct": 1.41,
+        "n_components": 1
+      },
+      "Chai Wan": {
+        "rank_wdeg": 91,
+        "rank_pr": 92,
+        "rank_bc": 84,
+        "rank_eff": 91,
+        "eff_drop_pct": 1.36,
+        "n_components": 1
+      },
+      "AsiaWorld-Expo": {
+        "rank_wdeg": 74,
+        "rank_pr": 57,
+        "rank_bc": 84,
+        "rank_eff": 92,
+        "eff_drop_pct": 1.15,
+        "n_components": 1
+      },
+      "Lo Wu": {
+        "rank_wdeg": 94,
+        "rank_pr": 91,
+        "rank_bc": 84,
+        "rank_eff": 93,
+        "eff_drop_pct": 1.06,
+        "n_components": 1
+      },
+      "Disneyland Resort": {
+        "rank_wdeg": 95,
+        "rank_pr": 87,
+        "rank_bc": 84,
+        "rank_eff": 94,
+        "eff_drop_pct": 1.03,
+        "n_components": 1
+      },
+      "Tuen Mun": {
+        "rank_wdeg": 90,
+        "rank_pr": 80,
+        "rank_bc": 84,
+        "rank_eff": 95,
+        "eff_drop_pct": 1.0,
+        "n_components": 1
+      },
+      "Tung Chung": {
+        "rank_wdeg": 97,
+        "rank_pr": 97,
+        "rank_bc": 84,
+        "rank_eff": 96,
+        "eff_drop_pct": 0.97,
+        "n_components": 1
+      },
+      "Lok Ma Chau": {
+        "rank_wdeg": 96,
+        "rank_pr": 96,
+        "rank_bc": 84,
+        "rank_eff": 97,
+        "eff_drop_pct": 0.93,
+        "n_components": 1
+      }
+    },
+    "efficiency_basis": "line-expanded graph at tau (closing a station removes all its line-nodes)",
+    "fragile_by_station": {
+      "Tai Wai": {
+        "station": "Tai Wai",
+        "degree": 4,
+        "w_degree_share": 0.0206188713616061,
+        "pagerank_85": 0.01684833907701204,
+        "betweenness": 0.3217105263157895,
+        "eff_drop_pct": 20.54095667879518,
+        "gcc_pct": 81.44329896907216,
+        "n_components": 3,
+        "lines": "EAL, TML",
+        "region": "NT East & North",
+        "rank_wdeg": 4,
+        "rank_pr": 4,
+        "rank_bc": 2,
+        "rank_eff": 1
+      },
+      "Admiralty": {
+        "station": "Admiralty",
+        "degree": 5,
+        "w_degree_share": 0.021946555024974515,
+        "pagerank_85": 0.017781662216019605,
+        "betweenness": 0.3006578947368421,
+        "eff_drop_pct": 14.621960338732057,
+        "gcc_pct": 94.84536082474226,
+        "n_components": 2,
+        "lines": "EAL, ISL, SIL, TWL",
+        "region": "Hong Kong Island",
+        "rank_wdeg": 2,
+        "rank_pr": 1,
+        "rank_bc": 3,
+        "rank_eff": 2
+      },
+      "Lai King": {
+        "station": "Lai King",
+        "degree": 4,
+        "w_degree_share": 0.015672398772869797,
+        "pagerank_85": 0.01537449464438268,
+        "betweenness": 0.15570175438596492,
+        "eff_drop_pct": 11.71364898709142,
+        "gcc_pct": 94.84536082474226,
+        "n_components": 2,
+        "lines": "TCL, TWL",
+        "region": "NT West & NW",
+        "rank_wdeg": 9,
+        "rank_pr": 8,
+        "rank_bc": 14,
+        "rank_eff": 3
+      },
+      "Che Kung Temple": {
+        "station": "Che Kung Temple",
+        "degree": 2,
+        "w_degree_share": 0.013864266741592947,
+        "pagerank_85": 0.011200927841772831,
+        "betweenness": 0.13662280701754387,
+        "eff_drop_pct": 10.897228206302781,
+        "gcc_pct": 91.75257731958763,
+        "n_components": 2,
+        "lines": "TML",
+        "region": "NT East & North",
+        "rank_wdeg": 15,
+        "rank_pr": 34,
+        "rank_bc": 23,
+        "rank_eff": 4
+      },
+      "Mei Foo": {
+        "station": "Mei Foo",
+        "degree": 4,
+        "w_degree_share": 0.01506740115955763,
+        "pagerank_85": 0.014426034068768587,
+        "betweenness": 0.218640350877193,
+        "eff_drop_pct": 10.326621654213753,
+        "gcc_pct": 91.75257731958763,
+        "n_components": 2,
+        "lines": "TML, TWL",
+        "region": "Kowloon",
+        "rank_wdeg": 11,
+        "rank_pr": 10,
+        "rank_bc": 5,
+        "rank_eff": 5
+      },
+      "Sha Tin": {
+        "station": "Sha Tin",
+        "degree": 2,
+        "w_degree_share": 0.009821833534921078,
+        "pagerank_85": 0.00967536425175959,
+        "betweenness": 0.1543859649122807,
+        "eff_drop_pct": 10.055533668932535,
+        "gcc_pct": 90.72164948453609,
+        "n_components": 2,
+        "lines": "EAL",
+        "region": "NT East & North",
+        "rank_wdeg": 58,
+        "rank_pr": 61,
+        "rank_bc": 15,
+        "rank_eff": 6
+      },
+      "Sha Tin Wai": {
+        "station": "Sha Tin Wai",
+        "degree": 2,
+        "w_degree_share": 0.012810887583455503,
+        "pagerank_85": 0.01052499350341427,
+        "betweenness": 0.11842105263157895,
+        "eff_drop_pct": 9.560111777987586,
+        "gcc_pct": 92.78350515463917,
+        "n_components": 2,
+        "lines": "TML",
+        "region": "NT East & North",
+        "rank_wdeg": 20,
+        "rank_pr": 47,
+        "rank_bc": 33,
+        "rank_eff": 7
+      },
+      "Central": {
+        "station": "Central",
+        "degree": 3,
+        "w_degree_share": 0.014307843589670546,
+        "pagerank_85": 0.01239468808196538,
+        "betweenness": 0.13399122807017544,
+        "eff_drop_pct": 9.416976364335463,
+        "gcc_pct": 94.84536082474226,
+        "n_components": 2,
+        "lines": "ISL, TWL",
+        "region": "Hong Kong Island",
+        "rank_wdeg": 13,
+        "rank_pr": 15,
+        "rank_bc": 27,
+        "rank_eff": 8
+      },
+      "Quarry Bay": {
+        "station": "Quarry Bay",
+        "degree": 3,
+        "w_degree_share": 0.01317024907057882,
+        "pagerank_85": 0.01207397155506585,
+        "betweenness": 0.14605263157894738,
+        "eff_drop_pct": 9.357945929627508,
+        "gcc_pct": 93.81443298969072,
+        "n_components": 2,
+        "lines": "ISL, TKL",
+        "region": "Hong Kong Island",
+        "rank_wdeg": 17,
+        "rank_pr": 18,
+        "rank_bc": 19,
+        "rank_eff": 9
+      },
+      "Fo Tan": {
+        "station": "Fo Tan",
+        "degree": 2,
+        "w_degree_share": 0.008207114517954788,
+        "pagerank_85": 0.009513917992270667,
+        "betweenness": 0.13662280701754387,
+        "eff_drop_pct": 8.548844668669886,
+        "gcc_pct": 91.75257731958763,
+        "n_components": 2,
+        "lines": "EAL",
+        "region": "NT East & North",
+        "rank_wdeg": 71,
+        "rank_pr": 63,
+        "rank_bc": 23,
+        "rank_eff": 10
+      }
+    }
+  },
+  "spectral": {
+    "lambda2_LG": 0.006438,
+    "fiedler_cut": 1.950665,
+    "fiedler_neg": 52,
+    "fiedler_pos": 45,
+    "fiedler_edges": [
+      {
+        "u": "Ho Man Tin",
+        "v": "To Kwa Wan",
+        "lines": "TML",
+        "w": 0.599
+      },
+      {
+        "u": "Hung Hom",
+        "v": "Mong Kok East",
+        "lines": "EAL",
+        "w": 0.352
+      },
+      {
+        "u": "North Point",
+        "v": "Quarry Bay",
+        "lines": "ISL;TKL",
+        "w": 0.476
+      },
+      {
+        "u": "Prince Edward",
+        "v": "Shek Kip Mei",
+        "lines": "KTL",
+        "w": 0.524
+      }
+    ],
+    "k_choice": 10,
+    "k_choice_rule": "peak rail-distance silhouette; eigengap is the largest jump inside k = 2..15 (k = 15 is the sweep edge)",
+    "k_gap_interior": 10,
+    "k_choice_cut_reduction_pct": 35.0,
+    "k_choice_extra_spread_km": 0.88,
+    "cluster_sizes_by_k": {
+      "2": {
+        "spectral": [
+          71,
+          26
+        ],
+        "kmeans": [
+          76,
+          21
+        ]
+      },
+      "3": {
+        "spectral": [
+          51,
+          24,
+          22
+        ],
+        "kmeans": [
+          60,
+          26,
+          11
+        ]
+      },
+      "4": {
+        "spectral": [
+          48,
+          21,
+          21,
+          7
+        ],
+        "kmeans": [
+          60,
+          22,
+          8,
+          7
+        ]
+      },
+      "5": {
+        "spectral": [
+          45,
+          20,
+          17,
+          8,
+          7
+        ],
+        "kmeans": [
+          46,
+          23,
+          13,
+          8,
+          7
+        ]
+      },
+      "6": {
+        "spectral": [
+          34,
+          20,
+          17,
+          10,
+          9,
+          7
+        ],
+        "kmeans": [
+          27,
+          25,
+          17,
+          13,
+          8,
+          7
+        ]
+      },
+      "7": {
+        "spectral": [
+          24,
+          17,
+          17,
+          14,
+          9,
+          9,
+          7
+        ],
+        "kmeans": [
+          27,
+          25,
+          17,
+          13,
+          6,
+          5,
+          4
+        ]
+      },
+      "8": {
+        "spectral": [
+          24,
+          17,
+          12,
+          10,
+          10,
+          9,
+          8,
+          7
+        ],
+        "kmeans": [
+          24,
+          18,
+          16,
+          14,
+          10,
+          6,
+          5,
+          4
+        ]
+      },
+      "9": {
+        "spectral": [
+          24,
+          14,
+          10,
+          10,
+          9,
+          9,
+          8,
+          7,
+          6
+        ],
+        "kmeans": [
+          24,
+          18,
+          16,
+          14,
+          10,
+          6,
+          4,
+          3,
+          2
+        ]
+      },
+      "10": {
+        "spectral": [
+          22,
+          16,
+          10,
+          10,
+          9,
+          9,
+          8,
+          7,
+          4,
+          2
+        ],
+        "kmeans": [
+          23,
+          18,
+          17,
+          9,
+          8,
+          7,
+          6,
+          4,
+          3,
+          2
+        ]
+      },
+      "11": {
+        "spectral": [
+          17,
+          15,
+          13,
+          10,
+          8,
+          7,
+          7,
+          7,
+          7,
+          4,
+          2
+        ],
+        "kmeans": [
+          19,
+          14,
+          14,
+          12,
+          8,
+          8,
+          7,
+          6,
+          4,
+          3,
+          2
+        ]
+      },
+      "12": {
+        "spectral": [
+          17,
+          15,
+          10,
+          8,
+          7,
+          7,
+          6,
+          6,
+          6,
+          6,
+          5,
+          4
+        ],
+        "kmeans": [
+          20,
+          19,
+          15,
+          9,
+          8,
+          7,
+          4,
+          4,
+          4,
+          3,
+          2,
+          2
+        ]
+      },
+      "13": {
+        "spectral": [
+          18,
+          13,
+          10,
+          9,
+          7,
+          7,
+          6,
+          6,
+          6,
+          5,
+          4,
+          4,
+          2
+        ],
+        "kmeans": [
+          20,
+          19,
+          15,
+          9,
+          8,
+          5,
+          4,
+          4,
+          4,
+          3,
+          2,
+          2,
+          2
+        ]
+      },
+      "14": {
+        "spectral": [
+          16,
+          13,
+          10,
+          8,
+          7,
+          6,
+          6,
+          6,
+          5,
+          5,
+          5,
+          4,
+          4,
+          2
+        ],
+        "kmeans": [
+          21,
+          16,
+          9,
+          9,
+          8,
+          8,
+          5,
+          4,
+          4,
+          4,
+          3,
+          2,
+          2,
+          2
+        ]
+      },
+      "15": {
+        "spectral": [
+          11,
+          9,
+          8,
+          8,
+          7,
+          6,
+          6,
+          6,
+          6,
+          6,
+          5,
+          5,
+          5,
+          5,
+          4
+        ],
+        "kmeans": [
+          16,
+          12,
+          11,
+          9,
+          8,
+          8,
+          7,
+          5,
+          4,
+          4,
+          4,
+          3,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    "small_clusters_k_choice": {
+      "spectral": [
+        [
+          "Airport",
+          "AsiaWorld-Expo"
+        ]
+      ],
+      "kmeans": [
+        [
+          "Airport",
+          "AsiaWorld-Expo",
+          "Tung Chung"
+        ],
+        [
+          "Disneyland Resort",
+          "Sunny Bay"
+        ]
+      ]
+    },
+    "cuts_fewer_than_kmeans": {
+      "fewer_at_every_k": true,
+      "pct_fewer_min": 11.5,
+      "pct_fewer_median": 33.3,
+      "pct_fewer_max": 50.0,
+      "k_at_min": 15,
+      "k_at_max": 5
+    },
+    "airport_tsing_yi_weight": 0.069,
+    "median_link_weight": 0.484,
+    "k_sweep": [
+      {
+        "k": 2,
+        "eigengap": 0.0005,
+        "sil_rail_sp": 0.2599,
+        "sil_rail_km": 0.3094,
+        "sil_geo_sp": 0.2552,
+        "sil_geo_km": 0.523,
+        "disp_km_sp": 7.2181,
+        "disp_km_km": 6.2825,
+        "cut_edges_sp": 4,
+        "cut_edges_km": 5,
+        "cut_w_sp": 1.9736,
+        "cut_w_km": 1.3847
+      },
+      {
+        "k": 3,
+        "eigengap": 0.0062,
+        "sil_rail_sp": 0.3582,
+        "sil_rail_km": 0.2591,
+        "sil_geo_sp": 0.1775,
+        "sil_geo_km": 0.4683,
+        "disp_km_sp": 6.3794,
+        "disp_km_km": 5.2145,
+        "cut_edges_sp": 5,
+        "cut_edges_km": 9,
+        "cut_w_sp": 2.5113,
+        "cut_w_km": 1.7187
+      },
+      {
+        "k": 4,
+        "eigengap": 0.0021,
+        "sil_rail_sp": 0.3819,
+        "sil_rail_km": 0.199,
+        "sil_geo_sp": 0.2453,
+        "sil_geo_km": 0.4569,
+        "disp_km_sp": 5.2076,
+        "disp_km_km": 4.5904,
+        "cut_edges_sp": 6,
+        "cut_edges_km": 11,
+        "cut_w_sp": 2.4569,
+        "cut_w_km": 2.1051
+      },
+      {
+        "k": 5,
+        "eigengap": 0.009,
+        "sil_rail_sp": 0.3685,
+        "sil_rail_km": 0.1678,
+        "sil_geo_sp": 0.2323,
+        "sil_geo_km": 0.3633,
+        "disp_km_sp": 4.7958,
+        "disp_km_km": 4.0137,
+        "cut_edges_sp": 7,
+        "cut_edges_km": 14,
+        "cut_w_sp": 2.9533,
+        "cut_w_km": 4.8346
+      },
+      {
+        "k": 6,
+        "eigengap": 0.0045,
+        "sil_rail_sp": 0.411,
+        "sil_rail_km": 0.2243,
+        "sil_geo_sp": 0.2657,
+        "sil_geo_km": 0.4075,
+        "disp_km_sp": 4.267,
+        "disp_km_km": 3.383,
+        "cut_edges_sp": 9,
+        "cut_edges_km": 15,
+        "cut_w_sp": 3.3903,
+        "cut_w_km": 5.3384
+      },
+      {
+        "k": 7,
+        "eigengap": 0.006,
+        "sil_rail_sp": 0.4247,
+        "sil_rail_km": 0.3143,
+        "sil_geo_sp": 0.276,
+        "sil_geo_km": 0.4211,
+        "disp_km_sp": 3.9156,
+        "disp_km_km": 3.0633,
+        "cut_edges_sp": 11,
+        "cut_edges_km": 14,
+        "cut_w_sp": 4.2097,
+        "cut_w_km": 5.14
+      },
+      {
+        "k": 8,
+        "eigengap": 0.0078,
+        "sil_rail_sp": 0.4433,
+        "sil_rail_km": 0.3455,
+        "sil_geo_sp": 0.2549,
+        "sil_geo_km": 0.4454,
+        "disp_km_sp": 3.7782,
+        "disp_km_km": 2.6718,
+        "cut_edges_sp": 11,
+        "cut_edges_km": 18,
+        "cut_w_sp": 4.0744,
+        "cut_w_km": 6.2042
+      },
+      {
+        "k": 9,
+        "eigengap": 0.0023,
+        "sil_rail_sp": 0.4096,
+        "sil_rail_km": 0.3529,
+        "sil_geo_sp": 0.2363,
+        "sil_geo_km": 0.4604,
+        "disp_km_sp": 3.7495,
+        "disp_km_km": 2.4821,
+        "cut_edges_sp": 13,
+        "cut_edges_km": 19,
+        "cut_w_sp": 4.4817,
+        "cut_w_km": 6.3196
+      },
+      {
+        "k": 10,
+        "eigengap": 0.0245,
+        "sil_rail_sp": 0.4675,
+        "sil_rail_km": 0.3119,
+        "sil_geo_sp": 0.2782,
+        "sil_geo_km": 0.4641,
+        "disp_km_sp": 3.1654,
+        "disp_km_km": 2.2848,
+        "cut_edges_sp": 13,
+        "cut_edges_km": 20,
+        "cut_w_sp": 4.7498,
+        "cut_w_km": 6.3688
+      },
+      {
+        "k": 11,
+        "eigengap": 0.0124,
+        "sil_rail_sp": 0.4388,
+        "sil_rail_km": 0.2429,
+        "sil_geo_sp": 0.2767,
+        "sil_geo_km": 0.4296,
+        "disp_km_sp": 2.9043,
+        "disp_km_km": 2.1496,
+        "cut_edges_sp": 16,
+        "cut_edges_km": 26,
+        "cut_w_sp": 6.0669,
+        "cut_w_km": 8.5945
+      },
+      {
+        "k": 12,
+        "eigengap": 0.0055,
+        "sil_rail_sp": 0.4312,
+        "sil_rail_km": 0.3054,
+        "sil_geo_sp": 0.2953,
+        "sil_geo_km": 0.4667,
+        "disp_km_sp": 2.89,
+        "disp_km_km": 2.0071,
+        "cut_edges_sp": 17,
+        "cut_edges_km": 22,
+        "cut_w_sp": 6.2835,
+        "cut_w_km": 6.7843
+      },
+      {
+        "k": 13,
+        "eigengap": 0.0109,
+        "sil_rail_sp": 0.4566,
+        "sil_rail_km": 0.3217,
+        "sil_geo_sp": 0.3277,
+        "sil_geo_km": 0.4836,
+        "disp_km_sp": 2.461,
+        "disp_km_km": 1.8567,
+        "cut_edges_sp": 18,
+        "cut_edges_km": 23,
+        "cut_w_sp": 6.2245,
+        "cut_w_km": 6.9648
+      },
+      {
+        "k": 14,
+        "eigengap": 0.0178,
+        "sil_rail_sp": 0.4494,
+        "sil_rail_km": 0.3477,
+        "sil_geo_sp": 0.2938,
+        "sil_geo_km": 0.4822,
+        "disp_km_sp": 2.3586,
+        "disp_km_km": 1.7161,
+        "cut_edges_sp": 19,
+        "cut_edges_km": 24,
+        "cut_w_sp": 6.9265,
+        "cut_w_km": 7.1681
+      },
+      {
+        "k": 15,
+        "eigengap": 0.0264,
+        "sil_rail_sp": 0.4157,
+        "sil_rail_km": 0.3482,
+        "sil_geo_sp": 0.2682,
+        "sil_geo_km": 0.49,
+        "disp_km_sp": 2.6847,
+        "disp_km_km": 1.5589,
+        "cut_edges_sp": 23,
+        "cut_edges_km": 26,
+        "cut_w_sp": 8.4488,
+        "cut_w_km": 7.7206
+      }
+    ],
+    "k_sweep_by_k": {
+      "2": {
+        "k": 2,
+        "eigengap": 0.0005,
+        "sil_rail_sp": 0.2599,
+        "sil_rail_km": 0.3094,
+        "sil_geo_sp": 0.2552,
+        "sil_geo_km": 0.523,
+        "disp_km_sp": 7.2181,
+        "disp_km_km": 6.2825,
+        "cut_edges_sp": 4,
+        "cut_edges_km": 5,
+        "cut_w_sp": 1.9736,
+        "cut_w_km": 1.3847
+      },
+      "3": {
+        "k": 3,
+        "eigengap": 0.0062,
+        "sil_rail_sp": 0.3582,
+        "sil_rail_km": 0.2591,
+        "sil_geo_sp": 0.1775,
+        "sil_geo_km": 0.4683,
+        "disp_km_sp": 6.3794,
+        "disp_km_km": 5.2145,
+        "cut_edges_sp": 5,
+        "cut_edges_km": 9,
+        "cut_w_sp": 2.5113,
+        "cut_w_km": 1.7187
+      },
+      "4": {
+        "k": 4,
+        "eigengap": 0.0021,
+        "sil_rail_sp": 0.3819,
+        "sil_rail_km": 0.199,
+        "sil_geo_sp": 0.2453,
+        "sil_geo_km": 0.4569,
+        "disp_km_sp": 5.2076,
+        "disp_km_km": 4.5904,
+        "cut_edges_sp": 6,
+        "cut_edges_km": 11,
+        "cut_w_sp": 2.4569,
+        "cut_w_km": 2.1051
+      },
+      "5": {
+        "k": 5,
+        "eigengap": 0.009,
+        "sil_rail_sp": 0.3685,
+        "sil_rail_km": 0.1678,
+        "sil_geo_sp": 0.2323,
+        "sil_geo_km": 0.3633,
+        "disp_km_sp": 4.7958,
+        "disp_km_km": 4.0137,
+        "cut_edges_sp": 7,
+        "cut_edges_km": 14,
+        "cut_w_sp": 2.9533,
+        "cut_w_km": 4.8346
+      },
+      "6": {
+        "k": 6,
+        "eigengap": 0.0045,
+        "sil_rail_sp": 0.411,
+        "sil_rail_km": 0.2243,
+        "sil_geo_sp": 0.2657,
+        "sil_geo_km": 0.4075,
+        "disp_km_sp": 4.267,
+        "disp_km_km": 3.383,
+        "cut_edges_sp": 9,
+        "cut_edges_km": 15,
+        "cut_w_sp": 3.3903,
+        "cut_w_km": 5.3384
+      },
+      "7": {
+        "k": 7,
+        "eigengap": 0.006,
+        "sil_rail_sp": 0.4247,
+        "sil_rail_km": 0.3143,
+        "sil_geo_sp": 0.276,
+        "sil_geo_km": 0.4211,
+        "disp_km_sp": 3.9156,
+        "disp_km_km": 3.0633,
+        "cut_edges_sp": 11,
+        "cut_edges_km": 14,
+        "cut_w_sp": 4.2097,
+        "cut_w_km": 5.14
+      },
+      "8": {
+        "k": 8,
+        "eigengap": 0.0078,
+        "sil_rail_sp": 0.4433,
+        "sil_rail_km": 0.3455,
+        "sil_geo_sp": 0.2549,
+        "sil_geo_km": 0.4454,
+        "disp_km_sp": 3.7782,
+        "disp_km_km": 2.6718,
+        "cut_edges_sp": 11,
+        "cut_edges_km": 18,
+        "cut_w_sp": 4.0744,
+        "cut_w_km": 6.2042
+      },
+      "9": {
+        "k": 9,
+        "eigengap": 0.0023,
+        "sil_rail_sp": 0.4096,
+        "sil_rail_km": 0.3529,
+        "sil_geo_sp": 0.2363,
+        "sil_geo_km": 0.4604,
+        "disp_km_sp": 3.7495,
+        "disp_km_km": 2.4821,
+        "cut_edges_sp": 13,
+        "cut_edges_km": 19,
+        "cut_w_sp": 4.4817,
+        "cut_w_km": 6.3196
+      },
+      "10": {
+        "k": 10,
+        "eigengap": 0.0245,
+        "sil_rail_sp": 0.4675,
+        "sil_rail_km": 0.3119,
+        "sil_geo_sp": 0.2782,
+        "sil_geo_km": 0.4641,
+        "disp_km_sp": 3.1654,
+        "disp_km_km": 2.2848,
+        "cut_edges_sp": 13,
+        "cut_edges_km": 20,
+        "cut_w_sp": 4.7498,
+        "cut_w_km": 6.3688
+      },
+      "11": {
+        "k": 11,
+        "eigengap": 0.0124,
+        "sil_rail_sp": 0.4388,
+        "sil_rail_km": 0.2429,
+        "sil_geo_sp": 0.2767,
+        "sil_geo_km": 0.4296,
+        "disp_km_sp": 2.9043,
+        "disp_km_km": 2.1496,
+        "cut_edges_sp": 16,
+        "cut_edges_km": 26,
+        "cut_w_sp": 6.0669,
+        "cut_w_km": 8.5945
+      },
+      "12": {
+        "k": 12,
+        "eigengap": 0.0055,
+        "sil_rail_sp": 0.4312,
+        "sil_rail_km": 0.3054,
+        "sil_geo_sp": 0.2953,
+        "sil_geo_km": 0.4667,
+        "disp_km_sp": 2.89,
+        "disp_km_km": 2.0071,
+        "cut_edges_sp": 17,
+        "cut_edges_km": 22,
+        "cut_w_sp": 6.2835,
+        "cut_w_km": 6.7843
+      },
+      "13": {
+        "k": 13,
+        "eigengap": 0.0109,
+        "sil_rail_sp": 0.4566,
+        "sil_rail_km": 0.3217,
+        "sil_geo_sp": 0.3277,
+        "sil_geo_km": 0.4836,
+        "disp_km_sp": 2.461,
+        "disp_km_km": 1.8567,
+        "cut_edges_sp": 18,
+        "cut_edges_km": 23,
+        "cut_w_sp": 6.2245,
+        "cut_w_km": 6.9648
+      },
+      "14": {
+        "k": 14,
+        "eigengap": 0.0178,
+        "sil_rail_sp": 0.4494,
+        "sil_rail_km": 0.3477,
+        "sil_geo_sp": 0.2938,
+        "sil_geo_km": 0.4822,
+        "disp_km_sp": 2.3586,
+        "disp_km_km": 1.7161,
+        "cut_edges_sp": 19,
+        "cut_edges_km": 24,
+        "cut_w_sp": 6.9265,
+        "cut_w_km": 7.1681
+      },
+      "15": {
+        "k": 15,
+        "eigengap": 0.0264,
+        "sil_rail_sp": 0.4157,
+        "sil_rail_km": 0.3482,
+        "sil_geo_sp": 0.2682,
+        "sil_geo_km": 0.49,
+        "disp_km_sp": 2.6847,
+        "disp_km_km": 1.5589,
+        "cut_edges_sp": 23,
+        "cut_edges_km": 26,
+        "cut_w_sp": 8.4488,
+        "cut_w_km": 7.7206
+      }
+    }
+  },
+  "resilience": {
+    "n_mc": 1000,
+    "baseline_eff": 0.054553,
+    "se_m5_by_N": {
+      "25": 1.362,
+      "50": 1.015,
+      "100": 0.671,
+      "250": 0.42,
+      "500": 0.285,
+      "1000": 0.21
+    },
+    "m5": {
+      "mc_mean": 76.5,
+      "mc_median": 77.4,
+      "mc_p05": 64.0,
+      "mc_p95": 85.7,
+      "pr_atk": 55.2,
+      "bc_atk": 47.5,
+      "deg_atk": 42.5
+    },
+    "m10": {
+      "mc_mean": 57.6,
+      "mc_p05": 42.8,
+      "mc_p95": 69.4,
+      "pr_atk": 25.6,
+      "bc_atk": 29.0,
+      "deg_atk": 26.5
+    }
+  },
+  "fares": {
+    "n_od_pairs": 4463,
+    "n_pairs_total": 4656,
+    "n_pairs_used": 4463,
+    "n_pairs_excluded_ael": 191,
+    "n_pairs_excluded_zero_fare": 2,
+    "exclusion_rule": "All unordered pairs of the 97 modelled stations (4656), minus 191 pairs involving Airport or AsiaWorld-Expo (Airport Express fares are not in the open fare file), minus 2 pairs priced HK$0 in the fare table (Central\u2013Hong Kong: one shared paid area; Tsim Sha Tsui\u2013East Tsim Sha Tsui: free walkway outside the paid area). Fares are symmetric (max |fare(u,v) - fare(v,u)| = HK$0.00), so each pair is counted once.",
+    "n_origin_clusters": 94,
+    "n_stations_fare_to_central": 93,
+    "r2_ols": 0.8921,
+    "se_type": "clustered by origin station (CR1 sandwich)",
+    "coefficients": [
+      {
+        "term": "Intercept",
+        "ols_beta": 1.2032,
+        "se_cluster": 0.0213,
+        "ci95_low": 1.1613,
+        "ci95_high": 1.245,
+        "vif": null
+      },
+      {
+        "term": "ln(Rail km)",
+        "ols_beta": 0.4514,
+        "se_cluster": 0.01,
+        "ci95_low": 0.4317,
+        "ci95_high": 0.471,
+        "vif": 1.17
+      },
+      {
+        "term": "Cross-Harbour",
+        "ols_beta": 0.377,
+        "se_cluster": 0.0133,
+        "ci95_low": 0.3509,
+        "ci95_high": 0.403,
+        "vif": 1.03
+      },
+      {
+        "term": "Lo Wu / LMC Border",
+        "ols_beta": 0.874,
+        "se_cluster": 0.0216,
+        "ci95_low": 0.8316,
+        "ci95_high": 0.9163,
+        "vif": 1.08
+      },
+      {
+        "term": "Lantau Corridor",
+        "ols_beta": 0.2521,
+        "se_cluster": 0.0477,
+        "ci95_low": 0.1586,
+        "ci95_high": 0.3455,
+        "vif": 1.09
+      }
+    ],
+    "elasticity_km": 0.451,
+    "elasticity_km_ci95": [
+      0.432,
+      0.471
+    ],
+    "xh_premium_pct": 45.8,
+    "border_premium_pct": 139.6,
+    "lantau_premium_pct": 28.7,
+    "premium_ci95_pct": {
+      "xh": [
+        42.0,
+        49.6
+      ],
+      "border": [
+        129.7,
+        150.0
+      ],
+      "lantau": [
+        17.2,
+        41.3
+      ]
+    },
+    "max_vif": 1.17,
+    "cv_mse_base": 0.03049,
+    "cv_rmse_log_base": 0.1746,
+    "cv_typical_error_pct": 19.1,
+    "gd": {
+      "learning_rate": 0.7479,
+      "condition_number": 2.26,
+      "iterations": 35,
+      "max_abs_gap_vs_ols": 2.05e-10
+    },
+    "capacity": {
+      "degrees": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "train_mse": [
+        0.029759,
+        0.025684,
+        0.025675,
+        0.025593,
+        0.025406,
+        0.025228,
+        0.025227,
+        0.025198,
+        0.02516,
+        0.02516
+      ],
+      "cv_mse": [
+        0.030488,
+        0.026713,
+        0.026776,
+        0.026765,
+        0.026578,
+        0.026402,
+        0.026417,
+        0.026402,
+        0.026405,
+        0.026408
+      ],
+      "selected_degree": 8,
+      "degree_1se": 2,
+      "cv_se": [
+        0.002227,
+        0.002366,
+        0.002384,
+        0.002432,
+        0.002409,
+        0.002481,
+        0.002483,
+        0.002509,
+        0.002541,
+        0.00254
+      ],
+      "cv_mse_selected": 0.026402,
+      "cv_mse_degree10": 0.026408,
+      "gap_degree1": 0.000729,
+      "gap_degree10": 0.001249
+    },
+    "regularisation": {
+      "degree": 10,
+      "ridge_lambda_cv": 0.1,
+      "lambda_rule": "one-standard-error rule (largest lambda within 1 SE of the CV minimum)",
+      "ridge_lambda_cv_min": 1e-06,
+      "ridge_cv_mse": 0.028694,
+      "lasso_lambda_cv": 0.01,
+      "lambda_grid_min": 1e-08,
+      "ridge_lambda_at_grid_edge": false,
+      "lasso_lambda_at_grid_edge": true,
+      "lasso_unconverged_fits": 77,
+      "lasso_lambda_cv_min": 1e-08,
+      "lasso_cv_mse": 0.027724,
+      "lasso_n_nonzero": 6,
+      "lasso_n_terms": 13,
+      "lasso_nonzero_terms": [
+        "z^1",
+        "z^2",
+        "z^10",
+        "Cross-Harbour",
+        "Lo Wu / LMC Border",
+        "Lantau Corridor"
+      ]
+    },
+    "coefficients_by_term": {
+      "Intercept": {
+        "term": "Intercept",
+        "ols_beta": 1.2032,
+        "se_cluster": 0.0213,
+        "ci95_low": 1.1613,
+        "ci95_high": 1.245,
+        "vif": null
+      },
+      "ln(Rail km)": {
+        "term": "ln(Rail km)",
+        "ols_beta": 0.4514,
+        "se_cluster": 0.01,
+        "ci95_low": 0.4317,
+        "ci95_high": 0.471,
+        "vif": 1.17
+      },
+      "Cross-Harbour": {
+        "term": "Cross-Harbour",
+        "ols_beta": 0.377,
+        "se_cluster": 0.0133,
+        "ci95_low": 0.3509,
+        "ci95_high": 0.403,
+        "vif": 1.03
+      },
+      "Lo Wu / LMC Border": {
+        "term": "Lo Wu / LMC Border",
+        "ols_beta": 0.874,
+        "se_cluster": 0.0216,
+        "ci95_low": 0.8316,
+        "ci95_high": 0.9163,
+        "vif": 1.08
+      },
+      "Lantau Corridor": {
+        "term": "Lantau Corridor",
+        "ols_beta": 0.2521,
+        "se_cluster": 0.0477,
+        "ci95_low": 0.1586,
+        "ci95_high": 0.3455,
+        "vif": 1.09
+      }
+    },
+    "fare_ratio_vs_hk_island": {
+      "NT West & NW": {
+        "per_trip_to_central": 3.29,
+        "per_km": 0.64
+      },
+      "NT East & North": {
+        "per_trip_to_central": 3.14,
+        "per_km": 0.55
+      },
+      "Lantau & Airport": {
+        "per_trip_to_central": 3.69,
+        "per_km": 0.52
+      },
+      "Kowloon": {
+        "per_trip_to_central": 2.03,
+        "per_km": 1.03
+      },
+      "Hong Kong Island": {
+        "per_trip_to_central": 1.0,
+        "per_km": 1.0
+      }
+    }
+  },
+  "northern_link": {
+    "graph_basis": "journey times on the line-expanded graph at tau (new interchanges use tau); lambda2 on the physical graph",
+    "upgrades": [
+      {
+        "key": "northern_link",
+        "name": "Northern Link (KSR\u2013Kwu Tung, 4 new stns)",
+        "n_nodes": 101,
+        "dist_km": 10.7,
+        "end_to_end_min": 12.0,
+        "lambda2": 0.006578,
+        "lambda2_gain_pct": 2.2,
+        "eff97_gain_pct": 0.29,
+        "worst_drop_pct": 16.16,
+        "worst_station": "Tai Wai",
+        "tai_wai_drop_pct": 16.16
+      },
+      {
+        "key": "olympic_hku",
+        "name": "West Harbour Link (Olympic\u2013HKU)",
+        "n_nodes": 97,
+        "dist_km": 4.5,
+        "end_to_end_min": 6.86,
+        "lambda2": 0.00646,
+        "lambda2_gain_pct": 0.3,
+        "eff97_gain_pct": 0.16,
+        "worst_drop_pct": 20.51,
+        "worst_station": "Tai Wai",
+        "tai_wai_drop_pct": 20.51
+      },
+      {
+        "key": "kai_tak_north_point",
+        "name": "East Kowloon\u2013Island (Kai Tak\u2013North Point)",
+        "n_nodes": 97,
+        "dist_km": 4.41,
+        "end_to_end_min": 6.74,
+        "lambda2": 0.006454,
+        "lambda2_gain_pct": 0.3,
+        "eff97_gain_pct": 0.7,
+        "worst_drop_pct": 20.6,
+        "worst_station": "Tai Wai",
+        "tai_wai_drop_pct": 20.6
+      }
+    ],
+    "lambda2_before": 0.006438,
+    "lambda2_after": 0.006578,
+    "lambda2_gain_pct": 2.2,
+    "worst_drop_before_pct": 20.54,
+    "worst_station_before": "Tai Wai",
+    "worst_drop_after_pct": 16.16,
+    "worst_station_after": "Tai Wai",
+    "worst_after_checked_n_stations": 101,
+    "tai_wai_drop_after_pct": 16.16,
+    "tai_wai_components_after": 2,
+    "top5_drop_after": [
+      {
+        "station": "Tai Wai",
+        "drop_pct": 16.16
+      },
+      {
+        "station": "Admiralty",
+        "drop_pct": 14.57
+      },
+      {
+        "station": "Lai King",
+        "drop_pct": 11.7
+      },
+      {
+        "station": "Che Kung Temple",
+        "drop_pct": 10.87
+      },
+      {
+        "station": "Sha Tin Wai",
+        "drop_pct": 9.53
+      }
+    ],
+    "max_minutes_saved": 45.5,
+    "max_saved_origin": "Kam Sheung Road",
+    "max_saved_destination": "Lok Ma Chau",
+    "max_saved_before_min": 65.0,
+    "max_saved_after_min": 19.4,
+    "nw_ne_savings_via_ksr": {
+      "Lok Ma Chau": 41.5,
+      "Sheung Shui": 35.2,
+      "Fanling": 31.0,
+      "Tai Po Market": 16.7,
+      "University": 5.6
+    },
+    "nw_ne_savings_from_ksr": {
+      "Lok Ma Chau": 45.5,
+      "Sheung Shui": 39.2,
+      "Fanling": 35.0,
+      "Tai Po Market": 20.7,
+      "University": 9.6
+    },
+    "upstream_origins": [
+      "Tuen Mun",
+      "Tin Shui Wai",
+      "Yuen Long"
+    ],
+    "upstream_origins_identical": true,
+    "ksr_extra_equals_tau": true,
+    "max_nw_ne_saved_min": 45.5,
+    "yl_to_shs_before_min": 61.9,
+    "yl_to_shs_after_min": 26.8,
+    "fiedler_side_check": "Hypothesis REJECTED: the link's ends lie on opposite sides of the baseline Fiedler partition (Kam Sheung Road west/urban (v2 < 0); Kwu Tung sits between Sheung Shui and Lok Ma Chau, both east/NE (v2 >= 0)), so the Northern Link does cross the weakest cut. lambda2 rises only 2.2% because the link is long: four 3-min segments in series give a conductance of 1/12 = 0.083 per min, only 4.3% of the existing cut weight (1.951). Same-conductance links crossing the cut raise lambda2 by 1.5% (median) to 17.8% (max); links that stay on one side, by 1.1% (median).",
+    "link_crosses_fiedler_cut": true,
+    "nol_conductance_per_min": 0.0833,
+    "ksr_kwu_tung_straight_km": 8.9,
+    "nol_share_of_cut_weight_pct": 4.3,
+    "crossing_link_lambda2_gain_pct": {
+      "median": 1.5,
+      "max": 17.8,
+      "n_candidates": 301,
+      "best_pair": [
+        "Lok Ma Chau",
+        "Long Ping"
+      ]
+    },
+    "same_side_link_lambda2_gain_pct": {
+      "median": 1.1,
+      "max": 8.4,
+      "n_candidates": 214
+    },
+    "upgrades_by_key": {
+      "northern_link": {
+        "key": "northern_link",
+        "name": "Northern Link (KSR\u2013Kwu Tung, 4 new stns)",
+        "n_nodes": 101,
+        "dist_km": 10.7,
+        "end_to_end_min": 12.0,
+        "lambda2": 0.006578,
+        "lambda2_gain_pct": 2.2,
+        "eff97_gain_pct": 0.29,
+        "worst_drop_pct": 16.16,
+        "worst_station": "Tai Wai",
+        "tai_wai_drop_pct": 16.16
+      },
+      "olympic_hku": {
+        "key": "olympic_hku",
+        "name": "West Harbour Link (Olympic\u2013HKU)",
+        "n_nodes": 97,
+        "dist_km": 4.5,
+        "end_to_end_min": 6.86,
+        "lambda2": 0.00646,
+        "lambda2_gain_pct": 0.3,
+        "eff97_gain_pct": 0.16,
+        "worst_drop_pct": 20.51,
+        "worst_station": "Tai Wai",
+        "tai_wai_drop_pct": 20.51
+      },
+      "kai_tak_north_point": {
+        "key": "kai_tak_north_point",
+        "name": "East Kowloon\u2013Island (Kai Tak\u2013North Point)",
+        "n_nodes": 97,
+        "dist_km": 4.41,
+        "end_to_end_min": 6.74,
+        "lambda2": 0.006454,
+        "lambda2_gain_pct": 0.3,
+        "eff97_gain_pct": 0.7,
+        "worst_drop_pct": 20.6,
+        "worst_station": "Tai Wai",
+        "tai_wai_drop_pct": 20.6
+      }
+    }
+  },
+  "kde": {
+    "bandwidth_silverman_min": 4.66,
+    "n_modes": {
+      "h_silverman": 1,
+      "h_half": 2
+    },
+    "mode_locations_min": {
+      "h_silverman": [
+        14.1
+      ],
+      "h_half": [
+        14.8,
+        27.5
+      ]
+    },
+    "lower_floor_min": 1.8,
+    "excess_kurtosis": -0.651
+  },
+  "burden_table": [
+    {
+      "region": "NT West & NW",
+      "n_stations": 13,
+      "mean_cbd_min": 31.2,
+      "max_cbd_min": 47.2,
+      "mean_fare_central": 22.08,
+      "mean_fare_per_km": 1.16,
+      "max_single_hub_drop_pct": 11.71,
+      "top_fragile_station": "Lai King",
+      "nol_network_min_saved": 1.09
+    },
+    {
+      "region": "NT East & North",
+      "n_stations": 24,
+      "mean_cbd_min": 26.9,
+      "max_cbd_min": 42.9,
+      "mean_fare_central": 21.12,
+      "mean_fare_per_km": 0.99,
+      "max_single_hub_drop_pct": 20.54,
+      "top_fragile_station": "Tai Wai",
+      "nol_network_min_saved": 0.68
+    },
+    {
+      "region": "Lantau & Airport",
+      "n_stations": 5,
+      "mean_cbd_min": 33.7,
+      "max_cbd_min": 36.9,
+      "mean_fare_central": 24.8,
+      "mean_fare_per_km": 0.94,
+      "max_single_hub_drop_pct": 3.17,
+      "top_fragile_station": "Sunny Bay",
+      "nol_network_min_saved": 0.17
+    },
+    {
+      "region": "Kowloon",
+      "n_stations": 32,
+      "mean_cbd_min": 14.6,
+      "max_cbd_min": 28.5,
+      "mean_fare_central": 13.66,
+      "mean_fare_per_km": 1.87,
+      "max_single_hub_drop_pct": 10.33,
+      "top_fragile_station": "Mei Foo",
+      "nol_network_min_saved": 0.03
+    },
+    {
+      "region": "Hong Kong Island",
+      "n_stations": 23,
+      "mean_cbd_min": 8.4,
+      "max_cbd_min": 22.2,
+      "mean_fare_central": 6.72,
+      "mean_fare_per_km": 1.81,
+      "max_single_hub_drop_pct": 14.62,
+      "top_fragile_station": "Admiralty",
+      "nol_network_min_saved": 0.0
+    }
+  ],
+  "burden_by_region": {
+    "NT West & NW": {
+      "region": "NT West & NW",
+      "n_stations": 13,
+      "mean_cbd_min": 31.2,
+      "max_cbd_min": 47.2,
+      "mean_fare_central": 22.08,
+      "mean_fare_per_km": 1.16,
+      "max_single_hub_drop_pct": 11.71,
+      "top_fragile_station": "Lai King",
+      "nol_network_min_saved": 1.09
+    },
+    "NT East & North": {
+      "region": "NT East & North",
+      "n_stations": 24,
+      "mean_cbd_min": 26.9,
+      "max_cbd_min": 42.9,
+      "mean_fare_central": 21.12,
+      "mean_fare_per_km": 0.99,
+      "max_single_hub_drop_pct": 20.54,
+      "top_fragile_station": "Tai Wai",
+      "nol_network_min_saved": 0.68
+    },
+    "Lantau & Airport": {
+      "region": "Lantau & Airport",
+      "n_stations": 5,
+      "mean_cbd_min": 33.7,
+      "max_cbd_min": 36.9,
+      "mean_fare_central": 24.8,
+      "mean_fare_per_km": 0.94,
+      "max_single_hub_drop_pct": 3.17,
+      "top_fragile_station": "Sunny Bay",
+      "nol_network_min_saved": 0.17
+    },
+    "Kowloon": {
+      "region": "Kowloon",
+      "n_stations": 32,
+      "mean_cbd_min": 14.6,
+      "max_cbd_min": 28.5,
+      "mean_fare_central": 13.66,
+      "mean_fare_per_km": 1.87,
+      "max_single_hub_drop_pct": 10.33,
+      "top_fragile_station": "Mei Foo",
+      "nol_network_min_saved": 0.03
+    },
+    "Hong Kong Island": {
+      "region": "Hong Kong Island",
+      "n_stations": 23,
+      "mean_cbd_min": 8.4,
+      "max_cbd_min": 22.2,
+      "mean_fare_central": 6.72,
+      "mean_fare_per_km": 1.81,
+      "max_single_hub_drop_pct": 14.62,
+      "top_fragile_station": "Admiralty",
+      "nol_network_min_saved": 0.0
+    }
+  },
+  "derived": {
+    "network_mean_cbd_min": 19.8,
+    "network_mean_cbd_basis": "mean over the non-CBD stations (same as commute.mean_cbd_min)",
+    "network_mean_cbd_n_stations": 95,
+    "network_mean_fare_central": 15.6,
+    "network_mean_fare_basis": "mean over the stations with a fare to Central (fare > 0)",
+    "network_mean_fare_n_stations": 93,
+    "fragility_top2_stations": [
+      "Tai Wai",
+      "Admiralty"
+    ],
+    "burden_flags_by_region": {
+      "NT West & NW": {
+        "time": true,
+        "fare": true,
+        "fragility": false
+      },
+      "NT East & North": {
+        "time": true,
+        "fare": true,
+        "fragility": true
+      },
+      "Lantau & Airport": {
+        "time": true,
+        "fare": true,
+        "fragility": false
+      },
+      "Kowloon": {
+        "time": false,
+        "fare": false,
+        "fragility": false
+      },
+      "Hong Kong Island": {
+        "time": false,
+        "fare": false,
+        "fragility": true
+      }
+    },
+    "burden_count_by_region": {
+      "NT West & NW": 2,
+      "NT East & North": 3,
+      "Lantau & Airport": 2,
+      "Kowloon": 0,
+      "Hong Kong Island": 1
+    },
+    "distance_doubling_pct": 36.7,
+    "outer_regions": [
+      "NT West & NW",
+      "NT East & North",
+      "Lantau & Airport"
+    ],
+    "outer_mean_cbd_min_low": 26.9,
+    "outer_mean_cbd_min_high": 33.7,
+    "outer_fare_ratio_low": 3.14,
+    "outer_fare_ratio_high": 3.69
+  }
+}

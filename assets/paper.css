@@ -1,0 +1,121 @@
+/* Paper stylesheet: A4, Times New Roman body and headings, booktabs tables, Finding boxes.
+   Times New Roman from the system; TeX Gyre Termes bundled as the metric-compatible fallback. */
+
+@font-face { font-family: "TeX Gyre Termes"; src: url("fonts/texgyretermes-regular.otf"); font-weight: 400; font-style: normal; }
+@font-face { font-family: "TeX Gyre Termes"; src: url("fonts/texgyretermes-italic.otf"); font-weight: 400; font-style: italic; }
+@font-face { font-family: "TeX Gyre Termes"; src: url("fonts/texgyretermes-bold.otf"); font-weight: 700; font-style: normal; }
+@font-face { font-family: "TeX Gyre Termes"; src: url("fonts/texgyretermes-bolditalic.otf"); font-weight: 700; font-style: italic; }
+
+:root {
+  --ink: #1b1b1b;
+  --muted: #555b63;
+  --rule: #1b1b1b;
+  --tint: #f4f1ec;          /* abstract box */
+  --accent: #D55E00;        /* same accent as the figures */
+  --accent-tint: #fbefe7;   /* Finding boxes */
+  --serif: "Times New Roman", "TeX Gyre Termes", "Liberation Serif", serif;
+}
+
+@page { size: A4; margin: 20mm 20mm 22mm 20mm; }
+
+html { font-size: 11pt; }
+body {
+  margin: 0; background: #fff; color: var(--ink);
+  font-family: var(--serif); font-size: 11pt; line-height: 1.3;
+  text-align: justify; hyphens: auto; -webkit-hyphens: auto;
+  font-variant-numeric: lining-nums;
+}
+p { margin: 0 0 0.45em; orphans: 3; widows: 3; }
+p + p { text-indent: 1.2em; }
+a { color: inherit; text-decoration: none; }
+a.xref { color: inherit; }
+em, i { font-style: italic; }
+
+/* ---------- title block ---------- */
+.title-block { text-align: center; margin: 0 0 12pt; }
+.title-block h1 { font-size: 19pt; line-height: 1.15; font-weight: 700; margin: 0 0 3pt; }
+.title-block .subtitle { font-size: 14pt; font-style: italic; margin: 0 0 9pt; }
+.title-block .authors { font-size: 11pt; margin: 0 0 3pt; }
+.title-block .meta { font-size: 10pt; color: var(--muted); margin: 0; }
+
+.abstract {
+  background: var(--tint); padding: 8pt 11pt 7pt; margin: 0 0 7pt;
+  font-size: 10pt; line-height: 1.3; break-inside: avoid;
+}
+.abstract p { text-indent: 0 !important; margin: 0 0 3pt; }
+.abstract .label, .keywords .label { font-weight: 700; }
+.keywords { font-size: 10pt; margin: 0 0 12pt; text-align: left; }
+
+/* ---------- headings ---------- */
+h2, h3 { font-family: var(--serif); text-align: left; break-after: avoid; page-break-after: avoid; }
+h2 { font-size: 13pt; font-weight: 700; margin: 13pt 0 4pt; }
+h3 { font-size: 11.5pt; font-weight: 700; font-style: italic; margin: 9pt 0 3pt; }
+h2 .num, h3 .num { display: inline-block; min-width: 1.9em; font-style: normal; }
+h2 + p, h3 + p, figure + p, .table-wrap + p, .eq + p { text-indent: 0; }
+.keep { break-inside: avoid; page-break-inside: avoid; }   /* heading kept with the block that follows it */
+
+/* ---------- lists ---------- */
+ul, ol { margin: 2pt 0 6pt; padding-left: 1.6em; }
+li { margin: 0 0 1.5pt; }
+ol.rq { list-style: none; padding-left: 0; }
+ol.rq li { padding-left: 3em; text-indent: -3em; }
+ol.rq b { display: inline-block; width: 3em; text-indent: 0; }
+
+/* ---------- figures ---------- */
+figure { margin: 8pt 0 10pt; break-inside: avoid; page-break-inside: avoid; }
+figure img { display: block; width: 100%; height: auto; }
+figure.half img { width: 49%; margin: 0 auto; }
+figcaption { font-size: 9.5pt; line-height: 1.25; text-align: justify; margin-top: 4pt; }
+figcaption .lab, caption .lab { font-weight: 700; }
+
+/* ---------- tables (booktabs: top, mid, bottom rules only) ---------- */
+.table-wrap { margin: 8pt 0 10pt; break-inside: avoid; page-break-inside: avoid; }
+table { width: 100%; border-collapse: collapse; font-size: 9.5pt; line-height: 1.22; font-variant-numeric: tabular-nums lining-nums; }
+caption { caption-side: top; text-align: justify; font-size: 9.5pt; line-height: 1.25; margin-bottom: 4pt; }
+thead th { border-top: 1.2pt solid var(--rule); border-bottom: 0.6pt solid var(--rule); font-weight: 700; padding: 3pt 5pt; text-align: left; vertical-align: bottom; }
+tbody td { padding: 2.2pt 5pt; text-align: left; vertical-align: top; }
+tbody tr:last-child td { border-bottom: 1.2pt solid var(--rule); }
+#tab-burden td:first-child, #tab-burden td:nth-child(6), #tab-critical td:last-child, #tab-critical td:first-child { white-space: nowrap; }
+td.num, th.num { text-align: right; }
+td.num { white-space: nowrap; }
+.table-note { font-size: 8.5pt; color: var(--muted); margin-top: 3pt; text-align: left; }
+
+/* ---------- equations ---------- */
+.eq { display: flex; align-items: center; margin: 5pt 0 7pt; break-inside: avoid; }
+.eq .body { flex: 1; text-align: center; }
+.eq .body .katex-display { margin: 0; }
+.eq .no { width: 3em; text-align: right; }
+.katex { font-size: 1.05em; }
+
+/* ---------- Finding boxes ---------- */
+.finding {
+  background: var(--accent-tint); border-left: 2.5pt solid var(--accent);
+  padding: 4pt 9pt; margin: 6pt 0 10pt; font-size: 10.5pt; line-height: 1.28;
+  break-inside: avoid; text-align: left;
+}
+.finding .label { font-weight: 700; color: var(--accent); margin-right: 0.35em; }
+
+/* ---------- references ---------- */
+.references { font-size: 9.5pt; line-height: 1.25; text-align: left; }
+.references p { padding-left: 1.6em; text-indent: -1.6em !important; margin: 0 0 3pt; }
+
+/* placeholder paragraphs (P7a design proof only) */
+p.placeholder { }
+
+/* Table 1 (methods map) is a lookup table: set slightly tighter so it can share a page with Figure 1 */
+#tab-methods { margin: 6pt 0 6pt; }
+#tab-methods table { font-size: 9pt; }
+#tab-methods tbody td { padding: 1.4pt 5pt; }
+
+/* Glyph overhang at a justified line end (e.g. an italic KaTeX subscript) must not widen the document, or
+   Chromium shrinks every page: running text stops 2 px (0.5 mm) short of the text block. */
+p, li { padding-right: 2px; }
+
+/* References start on a new page (Gate 2) */
+#sec-references { break-before: page; page-break-before: always; }
+/* burden marker in Table 5 */
+.burden { color: var(--accent); font-size: 0.85em; }
+
+/* a lead-in paragraph stays on the same page as its display equation; the equation box contains its fraction */
+p:has(+ .eq) { break-after: avoid; page-break-after: avoid; }
+.eq { padding: 3pt 0; }

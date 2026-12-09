@@ -1,0 +1,107 @@
+source,target,lines,n_lines,edge_type,dist_km,travel_min,weight_inv_min,oct_adult_fare
+Admiralty,Central,ISL;TWL,2,rail,0.7915,1.85,0.540541,4.9
+Admiralty,Exhibition Centre,EAL,1,rail,1.1602,1.8,0.555556,4.9
+Admiralty,Ocean Park,SIL,1,rail,3.4946,5.5,0.181818,5.9
+Admiralty,Tsim Sha Tsui,TWL,1,rail,2.2007,3.75,0.266667,10.6
+Admiralty,Wan Chai,ISL,1,rail,0.8601,1.94,0.515464,4.9
+Airport,AsiaWorld-Expo,AEL,1,rail,0.7999,1.36,0.735294,
+Airport,Tsing Yi,AEL,1,rail,18.1489,14.5,0.068966,
+Austin,East Tsim Sha Tsui,TML,1,rail,1.2007,1.83,0.546448,4.9
+Austin,Nam Cheong,TML,1,rail,2.9065,3.36,0.297619,5.9
+Causeway Bay,Tin Hau,ISL,1,rail,0.8883,1.98,0.505051,4.9
+Causeway Bay,Wan Chai,ISL,1,rail,1.1472,2.33,0.429185,4.9
+Central,Sheung Wan,ISL,1,rail,0.7649,1.81,0.552486,4.9
+Chai Wan,Heng Fa Chuen,ISL,1,rail,1.4238,2.7,0.37037,4.9
+Che Kung Temple,Sha Tin Wai,TML,1,rail,0.9502,1.61,0.621118,4.0
+Che Kung Temple,Tai Wai,TML,1,rail,0.794,1.47,0.680272,4.0
+Cheung Sha Wan,Lai Chi Kok,TWL,1,rail,0.8595,1.94,0.515464,4.9
+Cheung Sha Wan,Sham Shui Po,TWL,1,rail,0.8087,1.87,0.534759,4.9
+Choi Hung,Diamond Hill,KTL,1,rail,0.9545,2.07,0.483092,4.9
+Choi Hung,Kowloon Bay,KTL,1,rail,1.3656,2.63,0.380228,4.9
+City One,Sha Tin Wai,TML,1,rail,1.0796,1.72,0.581395,4.0
+City One,Shek Mun,TML,1,rail,0.7351,1.42,0.704225,4.0
+Diamond Hill,Hin Keng,TML,1,rail,4.1189,4.44,0.225225,8.6
+Diamond Hill,Kai Tak,TML,1,rail,1.1005,1.74,0.574713,4.9
+Diamond Hill,Wong Tai Sin,KTL,1,rail,0.8117,1.88,0.531915,4.9
+Disneyland Resort,Sunny Bay,DRL,1,rail,2.469,4.12,0.242718,7.4
+East Tsim Sha Tsui,Hung Hom,TML,1,rail,1.1374,1.78,0.561798,4.7
+Exhibition Centre,Hung Hom,EAL,1,rail,2.4314,2.93,0.341297,10.6
+Fanling,Sheung Shui,EAL,1,rail,1.4941,2.09,0.478469,4.0
+Fanling,Tai Wo,EAL,1,rail,5.1071,5.32,0.18797,4.6
+Fo Tan,Sha Tin,EAL,1,rail,1.7989,2.37,0.421941,4.0
+Fo Tan,University,EAL,1,rail,2.3606,2.87,0.348432,4.0
+Fortress Hill,North Point,ISL,1,rail,0.7941,1.85,0.540541,4.9
+Fortress Hill,Tin Hau,ISL,1,rail,0.6315,1.63,0.613497,4.9
+HKU,Kennedy Town,ISL,1,rail,0.7891,1.85,0.540541,4.9
+HKU,Sai Ying Pun,ISL,1,rail,0.7393,1.78,0.561798,4.9
+Hang Hau,Po Lam,TKL,1,rail,1.0026,2.13,0.469484,4.9
+Hang Hau,Tseung Kwan O,TKL,1,rail,1.018,2.16,0.462963,4.9
+Heng Fa Chuen,Shau Kei Wan,ISL,1,rail,1.1434,2.33,0.429185,4.9
+Heng On,Ma On Shan,TML,1,rail,1.0071,1.66,0.60241,4.0
+Heng On,Tai Shui Hang,TML,1,rail,0.9987,1.65,0.606061,4.0
+Hin Keng,Tai Wai,TML,1,rail,1.2785,1.9,0.526316,4.0
+Ho Man Tin,Hung Hom,TML,1,rail,0.7261,1.41,0.70922,4.9
+Ho Man Tin,To Kwa Wan,TML,1,rail,1.0179,1.67,0.598802,4.9
+Ho Man Tin,Whampoa,KTL,1,rail,0.8644,1.95,0.512821,4.9
+Ho Man Tin,Yau Ma Tei,KTL,1,rail,1.3244,2.57,0.389105,4.9
+Hong Kong,Kowloon,AEL;TCL,2,rail,2.2638,2.46,0.406504,10.6
+Hung Hom,Mong Kok East,EAL,1,rail,2.3292,2.84,0.352113,4.0
+Jordan,Tsim Sha Tsui,TWL,1,rail,0.8461,1.92,0.520833,4.9
+Jordan,Yau Ma Tei,TWL,1,rail,0.8858,1.98,0.505051,4.9
+Kai Tak,Sung Wong Toi,TML,1,rail,0.9748,1.63,0.613497,4.9
+Kam Sheung Road,Tsuen Wan West,TML,1,rail,8.8023,8.62,0.116009,13.6
+Kam Sheung Road,Yuen Long,TML,1,rail,3.145,3.57,0.280112,5.3
+Kowloon,Olympic,TCL,1,rail,1.4406,1.88,0.531915,4.9
+Kowloon,Tsing Yi,AEL,1,rail,8.1739,6.94,0.144092,11.0
+Kowloon Bay,Ngau Tau Kok,KTL,1,rail,1.0271,2.17,0.460829,4.9
+Kowloon Tong,Lok Fu,KTL,1,rail,0.9923,2.12,0.471698,4.9
+Kowloon Tong,Mong Kok East,EAL,1,rail,1.6936,2.27,0.440529,4.0
+Kowloon Tong,Shek Kip Mei,KTL,1,rail,1.0355,2.18,0.458716,4.9
+Kowloon Tong,Tai Wai,EAL,1,rail,4.0394,4.37,0.228833,6.7
+Kwai Fong,Kwai Hing,TWL,1,rail,0.7784,1.83,0.546448,4.9
+Kwai Fong,Lai King,TWL,1,rail,0.9631,2.08,0.480769,4.9
+Kwai Hing,Tai Wo Hau,TWL,1,rail,1.0586,2.21,0.452489,4.9
+Kwun Tong,Lam Tin,KTL,1,rail,0.9288,2.04,0.490196,4.9
+Kwun Tong,Ngau Tau Kok,KTL,1,rail,0.8561,1.94,0.515464,4.9
+LOHAS Park,Tseung Kwan O,TKL,1,rail,1.5909,2.93,0.341297,4.9
+Lai Chi Kok,Mei Foo,TWL,1,rail,0.9466,2.06,0.485437,4.9
+Lai King,Mei Foo,TWL,1,rail,1.7622,3.16,0.316456,4.9
+Lai King,Nam Cheong,TCL,1,rail,3.6928,3.63,0.275482,5.9
+Lai King,Tsing Yi,TCL,1,rail,2.2571,2.51,0.398406,4.9
+Lam Tin,Yau Tong,KTL,1,rail,1.0309,2.17,0.460829,4.9
+Lei Tung,South Horizons,SIL,1,rail,0.7321,1.77,0.564972,4.9
+Lei Tung,Wong Chuk Hang,SIL,1,rail,1.3803,2.65,0.377358,4.9
+Lo Wu,Sheung Shui,EAL,1,rail,3.366,3.77,0.265252,26.5
+Lok Fu,Wong Tai Sin,KTL,1,rail,0.8114,1.88,0.531915,4.9
+Lok Ma Chau,Sheung Shui,EAL,1,rail,6.5659,6.62,0.151057,26.5
+Long Ping,Tin Shui Wai,TML,1,rail,2.1383,2.67,0.374532,5.3
+Long Ping,Yuen Long,TML,1,rail,1.0292,1.68,0.595238,5.3
+Ma On Shan,Wu Kai Sha,TML,1,rail,1.346,1.96,0.510204,4.0
+Mei Foo,Nam Cheong,TML,1,rail,1.9307,2.48,0.403226,5.9
+Mei Foo,Tsuen Wan West,TML,1,rail,4.5068,4.78,0.209205,7.2
+Mong Kok,Prince Edward,KTL;TWL,2,rail,0.5939,1.58,0.632911,4.9
+Mong Kok,Yau Ma Tei,KTL;TWL,2,rail,0.7302,1.77,0.564972,4.9
+Nam Cheong,Olympic,TCL,1,rail,1.2125,1.7,0.588235,4.9
+North Point,Quarry Bay,ISL;TKL,2,rail,0.9784,2.1,0.47619,4.9
+Ocean Park,Wong Chuk Hang,SIL,1,rail,0.6211,1.62,0.617284,4.9
+Prince Edward,Sham Shui Po,TWL,1,rail,0.9253,2.03,0.492611,4.9
+Prince Edward,Shek Kip Mei,KTL,1,rail,0.8389,1.91,0.52356,4.9
+Quarry Bay,Tai Koo,ISL,1,rail,0.7575,1.8,0.555556,4.9
+Quarry Bay,Yau Tong,TKL,1,rail,3.0441,4.89,0.204499,10.6
+Sai Wan Ho,Shau Kei Wan,ISL,1,rail,0.7331,1.77,0.564972,4.9
+Sai Wan Ho,Tai Koo,ISL,1,rail,0.729,1.77,0.564972,4.9
+Sai Ying Pun,Sheung Wan,ISL,1,rail,0.9079,2.01,0.497512,4.9
+Sha Tin,Tai Wai,EAL,1,rail,1.3892,2.0,0.5,4.0
+Shek Mun,Tai Shui Hang,TML,1,rail,2.7908,3.25,0.307692,4.0
+Siu Hong,Tin Shui Wai,TML,1,rail,4.7949,5.04,0.198413,5.4
+Siu Hong,Tuen Mun,TML,1,rail,2.1112,2.65,0.377358,5.3
+Sung Wong Toi,To Kwa Wan,TML,1,rail,1.0048,1.66,0.60241,4.9
+Sunny Bay,Tsing Yi,TCL,1,rail,8.5692,7.44,0.134409,13.2
+Sunny Bay,Tung Chung,TCL,1,rail,10.139,8.67,0.11534,11.0
+Tai Po Market,Tai Wo,EAL,1,rail,1.2147,1.84,0.543478,4.0
+Tai Po Market,University,EAL,1,rail,5.3481,5.54,0.180505,4.6
+Tai Wo Hau,Tsuen Wan,TWL,1,rail,0.8031,1.87,0.534759,4.9
+Tiu Keng Leng,Tseung Kwan O,TKL,1,rail,0.8637,1.95,0.512821,4.9
+Tiu Keng Leng,Yau Tong,KTL;TKL,2,rail,1.7184,3.1,0.322581,4.9
+Central,Hong Kong,INTERCHANGE,1,interchange,0.2929,4.0,0.25,0.0
+East Tsim Sha Tsui,Tsim Sha Tsui,INTERCHANGE,1,interchange,0.303,4.0,0.25,0.0

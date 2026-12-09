@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Where Hong Kong's Rail Network Breaks: Spectral Resilience, Fare Equity and the Northern Link"
+type: software
+authors:
+  - family-names: Hassan
+    given-names: Muhammad
+  - family-names: Ahmed
+    given-names: Jawad
+  - family-names: Sheikh
+    given-names: Ghulam Nabi
+abstract: >-
+  A transfer-aware graph model of the Hong Kong MTR heavy-rail network, validated against official journey times.
+  It combines graph spectra, PageRank, Monte Carlo closure simulation and regularised fare regression to measure
+  three burdens riders carry (travel time, fares and fragility) and to evaluate the planned Northern Link.
+  The notebook, paper, slides and interactive website are generated reproducibly from a single results file.
+keywords:
+  - network resilience
+  - spectral clustering
+  - PageRank
+  - fare equity
+  - Monte Carlo simulation
+  - Hong Kong MTR
+license:
+  - MIT
+  - CC-BY-4.0
+repository-code: "https://github.com/muhammad-bats/HK-MTR-Network-Analysis"
+url: "https://muhammad-bats.github.io/HK-MTR-Network-Analysis/"
+preferred-citation:
+  type: report
+  title: "Where Hong Kong's Rail Network Breaks: Spectral Resilience, Fare Equity and the Northern Link"
+  authors:
+    - family-names: Hassan
+      given-names: Muhammad
+    - family-names: Ahmed
+      given-names: Jawad
+    - family-names: Sheikh
+      given-names: Ghulam Nabi
+  year: 2026
+  month: 11
+  institution:
+    name: "The Hong Kong Polytechnic University"
+  notes: "Team course project, AMA2233 Data Analytics and Visualization."
+  url: "https://github.com/muhammad-bats/HK-MTR-Network-Analysis"
